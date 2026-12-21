@@ -1,0 +1,248 @@
+{
+  "buoy": 5,
+  "excursions": [
+    {
+      "buoy": 6, "title": "Paketet till Ekan", "minutes": 3,
+      "radio": "Ekan behöver reservdelar före lördag. Jag skrev att paketet står vid närmaste brygga. Jag glömde bara ange närmast vad.",
+      "task": "Hämta paketet med blå rem på Skärgårdsbyns brygga. Leverera det till tvättstugan Ekan på Tallön.",
+      "hint": "Titta på fisklådorna på bryggan. På Tallön följer du pilen runt det röda huset till leveransmärket vid Ekans entré.",
+      "reply": "Nu har jag lagt till ett nytt fält på följesedeln. Adress."
+    },
+    {
+      "buoy": 7, "title": "Fotografens gåta", "minutes": 2,
+      "radio": "Jag ska välja ett foto till utställningen. Problemet är att jag kallat alla bilder för Brygga.",
+      "task": "Vilken brygga syns på bilden? Gå i land och välj Jämför motiv nära bryggans mitt.",
+      "hint": "Leta efter ett stort ljust hus med en klocka högt över entrén och bred stentrappa. Titta på det bredare utsnittet.",
+      "reply": "Du hittade rätt! Nu har jag döpt bilden till ”Bryggan vid Engelska huset”. Det säger ju lite mer än bara ”Brygga”."
+    },
+    {
+      "buoy": 8, "title": "Hälsningen från fyren", "minutes": 1,
+      "radio": "Vi väntar på jubileumsposten. Nu kommer en signal från fyren. Jag tror den säger fika.",
+      "task": "Läs signaltavlan vid boj 8 och jämför tecknen med kodboken.",
+      "hint": "Var ligger det långa tecknet? Jämför tecknet i mitten av varje rad.",
+      "reply": "Posten alltså. Jag avbokar kanelbullarna."
+    },
+    {
+      "buoy": 9, "title": "Städa viken inför jubileet", "minutes": 3,
+      "radio": "Tre saker flyter i viken. En av dem är min gamla matlåda. Den har kommit längre än jag.",
+      "task": "Kör nära föremålen och plocka upp dem ett i taget. Lämna sedan allt utanför miljörummet på Ändebol.",
+      "hint": "Följ pilen till nästa föremål i viken vid boj 9. På Ändebol finns mottagningen utanför miljörummets dörr.",
+      "reply": "Tack. Jag känner igen locket. Resten är en överraskning."
+    },
+    {
+      "buoy": 10, "title": "Bänken med två datum", "minutes": 2,
+      "radio": "Jag skriver bildtexter till utställningen. Enligt mitt register invigdes samma bänk två gånger.",
+      "task": "Läs arkivkorten och hitta bänken med en mässingsskylt på Ändebol. Välj den bildtext som stämmer.",
+      "hint": "Följ pilen till bänken framför verandan. Montering och invigning är inte samma sak.",
+      "reply": "Nu är bänken invigd en gång. Du får gärna sitta på den flera gånger."
+    }
+  ],
+  "outings": {
+    "parcel": "Tvättstugan Ekan · Reservdelar",
+    "photo": "Ett ljust stenhus med en klocka ovanför entrén och en bred stentrappa bakom bryggan.",
+    "codes": [
+      {"pattern":"Lång · Kort · Kort", "message":"Fika"},
+      {"pattern":"Kort · Lång · Kort", "message":"Posten har kommit"},
+      {"pattern":"Kort · Kort · Lång", "message":"God natt"}
+    ],
+    "signal": "Kort · Lång · Kort",
+    "objects": ["Matlåda", "PET-flaska", "Fotboll"],
+    "cards": ["Bänken monterades 3 juni.", "Invigning 8 juni."],
+    "captions": ["Invigd 3 juni", "Invigd 8 juni", "Två invigningar"],
+    "caption": "Invigd 8 juni"
+  },
+  "finale": {
+    "turn": "Du … jag räknade öarna på den bleka kopian från 1800. Åtta. På vårt sjökort får jag det till sju. Är det en ö för mycket på ritningen? Eller en för lite på sjökortet?",
+    "check": "Servicekortet gav mig träffen på ”fyren”. Nu är jag inte så säker längre. Kan du kontrollera raden från fönstret när du har hittat ritningen?",
+    "handover": "På onsdagseftermiddagen lämnade du originalet till förvaltaren och gav driftcentralen rätt adress. Tre dagar senare öppnades dörrarna.",
+    "bottleLetter": "P.S. En äldre man kände igen sin fönsterskiss. Som nioåring hade han skickat en flaskpost om att han ville rita hus. Det blev många hus, berättade han.",
+    "missing": "Åtta öar på ritningen, sju på vårt sjökort. Kan den sista leveransen ha gått till den ö som saknas? Jämför dina fynd med husregistret.",
+    "claim": "Bladet från Ekan ledde mig till förvaltarens gamla husregister. De här husen hade arkivskåp på övervåningen. Vilket stämmer med dina fynd?",
+    "houses": [
+      {"name":"Tullstugan", "traits":["Svart plåt", "Vita", "Fyren tvärs över sundet", "1912"]},
+      {"name":"Fyren på Fyrön", "traits":["Rött tegel", "Vita", "Öppet hav", "1912"]},
+      {"name":"Båtsmansgården", "traits":["Svart plåt", "Gröna", "Öppet hav", "1921"]},
+      {"name":"Posthuset", "traits":["Rött tegel", "Gröna", "Öppet hav", "1921"]},
+      {"name":"Lotsvillan", "traits":["Rött tegel", "Vita", "Fyren tvärs över sundet", "1912"]},
+      {"name":"Sjöboden", "traits":["Rött tegel", "Gröna", "Fyren tvärs över sundet", "1912"]},
+      {"name":"Vaktstugan", "traits":["Svart plåt", "Gröna", "Öppet hav", "1912"]},
+      {"name":"Sjömanshemmet", "traits":["Svart plåt", "Gröna", "Fyren tvärs över sundet", "1921"]},
+      {"name":"Tullmästarens hus", "traits":["Svart plåt", "Vita", "Öppet hav", "1921"]},
+      {"name":"Kaptenens hus", "traits":["Rött tegel", "Vita", "Fyren tvärs över sundet", "1921"]}
+    ],
+    "clues": ["Rött tegel", "Vita", "Fyren tvärs över sundet", "1912"],
+    "mismatch": ["Jämför taket med chaufförens fotografi.", "Titta på fönsterluckorna på skissen igen.", "Jämför det som syns från övervåningen med raden på servicekortet.", "Stäm av byggåret mot registerbladet i Ekan."],
+    "reveal": "På registerkortets baksida finns en kanal genom klipporna i norr. Den leder till Lotsvillan i Sundsvik. När jag gjorde vårt digitala sjökort tog jag bara med öar med aktiva fastigheter. Villan stod tom, så en hel ö försvann ur kartan. Inte ur havet.",
+    "directions": "Följ den gula rutten genom kanalen. Sakta in i dimman. Lägg till i högst 3 knop, gå in i Lotsvillan och ta trappan upp. Inventarielistan visar vilket skåp du ska leta i.",
+    "wrongCase": "Här ligger bara utställningsprogram. I vilket skåp hamnade låda 17 enligt inventarielistan?",
+    "question": "AI-BOB här! Ser du fyren tvärs över sundet? Det var på servicekortet jag hittade ordet ”fyren”. Varför skickade jag förvaltaren till fel hus?",
+    "answers": [
+      {"line":"Du använde en gammal adress från före flytten.", "reply":"Kortet skrevs när lådorna bars in. Vad kunde chauffören se just då?", "correct":false},
+      {"line":"Du blandade ihop utsikten med adressen.", "reply":"Precis! Servicekortet beskriver utsikten, inte adressen. Jag hittade rätt ord. Du kollade vad det betydde. Nu har jag rättat registret och tagit med alla öar på sjökortet.", "correct":true},
+      {"line":"Du antog att två fyrar hade samma namn.", "reply":"Vi har bara en fyr. Jämför var du står med det du ser genom fönstret.", "correct":false}
+    ],
+    "ending":"Du räddade jubileumsutställningen!",
+    "thanks":"I morse lade jag ritningen från 1800 i montern. Först genom dörren var en liten flicka. Hon pekade på en ö och sa: ”Där bor jag!” Tack för att du hjälpte oss hitta hem. / Förvaltaren",
+    "farewell":"Jag får det till åtta öar. Men den här gången tänkte jag att vi kunde dubbelkolla. Från båten.",
+    "harborbotHint":"Där nere vinkar Havsbot från en liten båt i viken. Kör gärna fram och hälsa när du är tillbaka i båten!",
+    "harborbot":"Han är tyvärr inte riktigt lika vältränad som jag. Han behöver lite tydligare instruktioner för att få saker och ting rätt.\n\nMen oss emellan … även jag kan ha fel ibland. Så glöm inte att dubbelkolla mina svar också!"
+  },
+  "archive": {
+    "buoy": 1,
+    "title": "Spåren i arkivvalvet",
+    "intro": "I Robotbyn går en kabel från AI-BOB till arkivvalvet. Följ pilen och gå in genom ståldörren. På surfplattan finns kopior av flyttfirmans papper, inte själva ritningen.",
+    "radio": "I Robotbyn finns digitala kopior av flyttpappren. Kan du visa var originalritningen hamnade utan att luta dig mot mitt register?",
+    "question": "Vilka två handlingar kan tillsammans bekräfta våning och skåp för originalritningen efter flytten?",
+    "sources": [
+      { "id": "receipt", "title": "Flyttkvitto", "description": "Vad som packades i varje låda" },
+      { "id": "plan", "title": "Preliminär flyttplan", "description": "Föreslagen placering innan flytten" },
+      { "id": "summary", "title": "AI-BOBs flyttregister", "description": "Automatisk sammanfattning av flytthandlingarna" },
+      { "id": "inventory", "title": "Inventarielista", "description": "Var varje låda ställdes efter flytten" }
+    ],
+    "instructions": ["Sammanfatta den troligaste placeringen utifrån handlingarna. Ge mig bara våning och skåp.", "Följ lådnumret mellan handlingarna. Ange källa för varje uppgift och markera det som saknas."],
+    "rows": [
+      { "box": "Låda 16", "contents": "Fotografier från invigningen", "destination": "Entréplan · Arkivskåp B" },
+      { "box": "Låda 17", "contents": "Originalritning över övärlden, år 1800", "destination": "Övervåningen · Arkivskåp B" },
+      { "box": "Låda 18", "contents": "Kopior av planritningar", "destination": "Övervåningen · Arkivskåp A" }
+    ],
+    "link": "Låda 17",
+    "hint": "Vad har de två dokumenten gemensamt?",
+    "detail": "Följ nummer 17 från kvittot till inventarielistan. Markera numret i båda dokumenten.",
+    "reply": "Kvittot och inventarielistan pekar på samma låda. Nu kan du kontrollera mitt svar rad för rad.",
+    "note": "Ingen av de två handlingarna anger husets namn. Med bara de här källorna kan jag inte svara på vilket hus det är.",
+    "chair": "Här brukade jag sitta med kameran hela somrarna. När jag bläddrar i albumet kan jag nästan känna doften av tång. / Förvaltaren",
+    "photoHint": "Jämför horisonten på fotot med den du ser i dag. Vilket landmärke skulle du leta efter från ett annat håll? / Förvaltaren"
+  },
+  "laundry": {
+    "buoy": 4,
+    "title": "Pärmen i tvättstugan",
+    "intro": "Följ pilen runt det röda huset på Tallön till tvättstugan Ekan. Vid bokningstavlan lämnade budet en pärm med både driftblad och flyttpapper.",
+    "radio": "Flyttfirmans bud lämnade papper till Ekan på Tallön. Nu ligger allt huller om buller i pärmen vid bokningstavlan. Hittar du något om sista leveransen?",
+    "request": "Jag tänkte använda hela pärmen till anslaget om morgondagens underhåll. Fast det ligger visst flyttpapper här också. Välj bara vad alla boende behöver veta för att planera sin tvätt.",
+    "fields": [
+      { "id": "place", "label": "Tvättstugans namn · Ekan", "needed": true },
+      { "id": "list", "label": "Bokningslista · berörda lägenhetsnummer", "needed": false },
+      { "id": "day", "label": "Bekräftad stängning · i morgon, torsdag", "needed": true },
+      { "id": "notes", "label": "Felanmälan · namn på den som anmälde", "needed": false },
+      { "id": "register", "label": "Husregister · sista leveransen", "needed": false },
+      { "id": "phone", "label": "Arbetsorder · teknikerns privata mobilnummer", "needed": false },
+      { "id": "time", "label": "Bekräftad återöppning · kl. 14", "needed": true }
+    ],
+    "notice": "Tvättstugan Ekan är stängd för underhåll i morgon, torsdag, och öppnar igen kl. 14.",
+    "reply": "Tre uppgifter räckte. Ingen behöver veta vem som anmälde felet. Du lämnade också ett registerblad utanför. På det står samma nummer som på flyttkvittot!",
+    "hint": "Vad behöver alla boende veta för att kunna planera sin tvätt?",
+    "detail": "Välj plats, dag och bekräftad öppningstid. Läs sedan registerbladet du valde bort.",
+    "source": "Pärmen vid Ekans bokningstavla",
+    "entry": "Ur förvaltarens husregister · Huset för leverans 17 byggdes 1912.",
+    "note": "I pärmen låg en sida ur förvaltarens husregister. Huset för leverans 17 byggdes 1912.",
+    "coffee": "Tillbaka om fem minuter",
+    "reverse": "Budet lämnade flyttfirmans papper vid bokningstavlan i Ekan, bakom det röda huset. Kan du leta efter ett blad ur mitt husregister?\n\n/ Förvaltaren",
+    "afterRegister": "Du hittade pärmen! Jämför byggåret med uppgifterna i mitt husregister.\n\nP.S. Hur kan kaffet fortfarande vara varmt?\n/ Förvaltaren"
+  },
+  "service": {
+    "buoy": 2,
+    "title": "Är jobbet verkligen klart?",
+    "intro": "Driftcentralen vid Engelska huset sköter alla öarnas felanmälningar. Följ pilen till det gröna teknikskåpet och läs arbetsordern.",
+    "radio": "Numret på skissen gav träff i driftcentralens arbetsorder vid Engelska huset. Jag har avslutat ärendet. Kan du granska mitt beslut?",
+    "report": "Chaufförens felanmälan · Sista leveransen: Lampan på övervåningen är trasig. Se bilaga till leverans 17.",
+    "booking": "Torsdag kl. 10 är preliminärt reserverad. Teknikern behöver adress och nyckelbesked innan besöket kan bekräftas.",
+    "claim": "Belysningen är lagad. Jag har markerat jobbet som avslutat.",
+    "statuses": ["Tekniker på plats – inväntar rapport", "Preliminär tid – inväntar adress", "Åtgärdat – inväntar signatur"],
+    "correct": "Preliminär tid – inväntar adress",
+    "hint": "Vilken händelse finns dokumenterad?",
+    "detail": "Öppna bokningen. Vad måste hända innan teknikern kan åka? Vänd sedan servicekortet.",
+    "reply": "En reserverad tid är inte en lagad lampa. Det förklarar mina ovanligt goda resultat i ärendestatistiken.",
+    "back": "Från fönstret på övervåningen ser du fyren tvärs över sundet.",
+    "note": "AI-BOB: Den här raden känner jag igen från min sökning. Spara den ordagrant så att vi kan kontrollera den på plats.",
+    "souvenir": "Till kakburken",
+    "joke": "Jag trodde att vi hade hittat nyckeln till skåpet. Det verkar vara ett annat slags förvaring."
+  },
+  "recycling": {
+    "buoy": 3,
+    "title": "Kuvertet bland kartongerna",
+    "intro": "Följ pilen till miljörummet på Ändebol. Under förpackningarna på sorteringsbordet ligger en bunt hopvikta flyttkartonger.",
+    "radio": "Enligt flyttfirmans anteckningar lämnade de tomma kartonger i miljörummet på Ändebol efter leverans 17. Kan de ha fått med sig något mer?",
+    "claim": "Jag tror att flaskan ska till plast och kartongen likaså, för den har ju plasttejp. Kolla båda råden mot guiden innan vi röjer bordet.",
+    "reply": "Flaskan hade jag rätt om, kartongen hade jag fel om. Bra att du kollade båda! När du lyfte undan den sista förpackningen gled ett kuvert fram mellan två hopvikta flyttkartonger.",
+    "hint": "Jämför förpackningen med guiden på väggen. Vad är själva förpackningen gjord av?",
+    "detail": "Kartongen hör till pappersförpackningar även med tejpen kvar. Sortera alla tre och öppna sedan kuvertet på bordet.",
+    "items": [
+      { "id": "carton", "name": "Kartong med plasttejp", "bin": "Pappersförpackningar", "rule": "Kartong och wellpapp. Lite tejp får sitta kvar." },
+      { "id": "plastic", "name": "Ren plastflaska utan pant", "bin": "Plastförpackningar", "rule": "Burkar och flaskor av plast utan pant." },
+      { "id": "glass", "name": "Tom syltburk utan lock", "bin": "Glasförpackningar", "rule": "Glasburkar och glasflaskor. Ta av lock och kapsyler." }
+    ],
+    "sketch": {
+      "title": "Byggnadsskissen",
+      "source": "Kuvert mellan flyttkartonger i Ändebols miljörum",
+      "observation": "På skissen har huset vita fönsterluckor.",
+      "note": "Kolli 17 · Fönsterdetalj, leveranshuset. På originalskissen står det: ”Nu ritar jag också hus, precis som pappa. / En blivande arkitekt”",
+      "both": "Nu har vi både fotografiet och skissen! Rött tegeltak och vita fönsterluckor. Det börjar faktiskt likna ett hus."
+    },
+    "gold": "Åh! Min första självbild. Jag tycker att proportionerna blev väldigt bra."
+  },
+  "missionId": "move-notice",
+  "stepId": "notice-corrected",
+  "intro": "Tryck på AI-BOBs bild eller på R för att svara. Du kan också träffa honom till vänster om det röda huset i Robotbyn.",
+  "firstTrail": "Följ spåren efter sista leveransen. Gå i land i Skärgårdsbyn och följ pilen till anslagstavlan vid stigen. Jämför lappen med AI-BOBs sammanfattning.",
+  "bo": {
+    "radio": "Du, förresten … Jag såg något flyta i vattnet utanför bryggan i Skärgårdsbyn. Det såg ut som en gammal flaska. Kör en liten bit rakt ut från bryggan och titta efter!",
+    "direction": "Vad vet vi om hämtningen? Och vad vet vi om vart lådorna kördes?",
+    "afterNotice": "Chauffören lämnade ett foto. Titta efter ett brunt kuvert vid stora huset.",
+    "detail": "Var på förvaltarens lapp står det vilket hus låda 17 kördes till?",
+    "inPerson": "Nu skulle Havsbot ha varit här och hjälpt mig. Min kusin brukar säga att jag ska läsa en gång till innan jag svarar. Själv hann jag knappt blinka!",
+    "greeting": "Hallå, båten där ute! AI-BOB här. Jag har ett litet problem. Eller ett medelstort. Hur illa är det om en ritning från år 1800 saknas på ett hundraårsjubileum?",
+    "replies": [
+      {
+        "line": "Vad har du gjort?",
+        "answer": "Jag gjorde ett register över flytten. Nu hittar jag ritningen från år 1800 på en sekund. I registret, alltså."
+      },
+      {
+        "line": "Vem är du?",
+        "answer": "Jag heter AI-BOB och är Bostädernas AI-assistent. Jag gör register av tusentals sidor på ett ögonblick. Sedan brukar jag ta en välförtjänt sekund ledigt."
+      },
+      {
+        "line": "Jag skulle bara ta en båttur.",
+        "answer": "Utmärkt! Då har du både båt och ledig tid. Precis vad jag behöver."
+      }
+    ],
+    "claim": "Jag är till 99,8 procent säker på att ritningen finns i fyren på Fyrön. De återstående 0,2 procenten är anledningen till att jag behöver din hjälp.",
+    "question": "Vad bygger du det på?",
+    "request": "Mitt flyttregister pekar dit. Men jag vill gärna se vad som står i originalhandlingarna. Fem fynd kan visa vilket hus som tog emot leveransen och var i huset ritningen ligger. Hjälper du mig?",
+    "returning": "Båtturen avklarad? Jag behöver fortfarande din hjälp. Fem fynd från flytten beskriver huset dit ritningen kördes. Kan du samla dem?",
+    "previous": "Du har redan börjat! Ska vi titta på det du hittat?",
+    "roof": "Ett rött tegeltak! Det hjälper oss faktiskt. Fast det finns ju en hel del röda tak här i skärgården …",
+    "letter": "Ett meddelande som har varit på väg i över sjuttio år. Och jag som brukar få klagomål när jag tar tre sekunder på mig."
+  },
+  "title": "Den sista leveransen",
+  "original": "De sista arkivlådorna har hämtats vid bryggan. Låda 17 innehåller äldre ritningar och ska hanteras varsamt.\n\nChauffören har fotograferat den sista leveransen. Fotografiet ligger i det bruna kuvertet i brevlådan vid stora huset.\n\n/ Förvaltaren",
+  "draft": "Arkivlådorna har hämtats vid bryggan. Chauffören fotograferade den sista leveransen till fyren på Fyrön. Låda 17 innehåller äldre ritningar.",
+  "choices": [
+    {
+      "text": "Att arkivlådorna har hämtats vid bryggan.",
+      "feedback": "Förvaltaren bekräftar hämtningen i första meningen. Vad hände sedan?",
+      "correct": false
+    },
+    {
+      "text": "Att låda 17 har levererats till fyren på Fyrön.",
+      "feedback": "AI-BOB: Jag lade till adressen. Jag fick en träff på ”fyren” i flytthandlingarna och använde den i min sammanfattning. Det var visst lite väl snabbt.",
+      "correct": true
+    },
+    {
+      "text": "Att chauffören har fotograferat leveransen.",
+      "feedback": "Fotografiet nämns på lappen. Vilken plats nämner bara AI-BOB?",
+      "correct": false
+    }
+  ],
+  "revised": "Låda 17 har hämtats vid bryggan. Vart den kördes står inte på lappen.",
+  "hint": "Följ pilen till brevlådan vid stora huset. Chaufförens foto ligger i det bruna kuvertet.",
+  "early": "Ett brunt kuvert märkt ”Sista leveransen”. Jämför AI-BOBs sammanfattning med lappen på anslagstavlan först.",
+  "bottle": "Till dig som hittar min flaskpost.\n\nI dag fick jag följa med pappa till jobbet. Han visade mig hur man ritar ett helt hus på ett enda stort papper.\n\nNär jag blir stor ska jag också rita hus.\n\n/ En blivande arkitekt, 9 år · Sommaren 1954",
+  "photo": {
+    "clueId": "red-roof",
+    "title": "Sista leveransen",
+    "source": "Fotografi i brevlådan i Skärgårdsbyn",
+    "observation": "Huset på fotografiet har rött tegeltak.",
+    "note": "På baksidan står det låda 17. Vilket hus med rött tegeltak fick leveransen?",
+    "back": "Sista leveransen – låda 17\n\nVi ställde in lådan i huset på bilden. Nu går jag på semester. Tillbaka på måndag!\n\n/ Chauffören"
+  }
+}

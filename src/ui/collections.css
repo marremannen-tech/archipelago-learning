@@ -1,0 +1,56 @@
+#adventure.journal .collection-count { color: #83ffe3; font-weight: 700; margin: 12px 0 }
+#adventure.journal .collection-tip, #adventure.journal .collection-summary strong { color: #ffdb71 }
+#adventure.journal .collection-summary { padding: 12px 16px; border-left: 3px solid #83ffe3; background: #103e52; border-radius: 4px }
+#adventure.journal .collection-summary p { margin: 4px 0 }
+#adventure.journal .collection-summary strong { font-size: 1em; line-height: inherit; letter-spacing: normal }
+#adventure.journal .collection-missing {
+    display: flex; align-items: center; gap: 16px; padding: 12px 18px; margin: 12px 0;
+    color: #bdd4de; background: #09283a; border: 1px dashed #558393; border-radius: 6px;
+}
+#adventure.journal .collection-missing::before {
+    content: '?'; display: grid; place-items: center; width: 30px; height: 38px; background: #233f51;
+    border: 1px solid #668fa2; border-radius: 2px; transform: rotate(-6deg); font: bold 22px Georgia,serif;
+}
+#adventure.journal .collection-sheet {
+    display: grid; grid-template-columns: 30% minmax(0,1fr); align-items: center; gap: 0 14px;
+    margin: 14px 0; padding: clamp(12px,3vw,18px); border-radius: 6px; color: #163348;
+    background: radial-gradient(ellipse at 65% 25%, #fffaf0, #f6ebd2 72%, #e1d1ac); box-shadow: 0 4px 12px #03192466;
+    overflow-wrap: anywhere; line-height: 1.4;
+}
+#adventure.journal .collection-label { font: 700 12px/1.4 'Segoe UI',sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #256060 }
+#adventure.journal .collection-sheet h2 { margin: 2px 0; font: bold 19px/1.2 Georgia,serif }
+#adventure.journal .collection-sheet p { margin: 4px 0 }
+#adventure.journal .collection-sheet details { grid-column: 1/-1; margin: 8px 0; border-top: 1px dashed #16334847; font-size: 15px }
+#adventure.journal .collection-sheet summary { cursor: pointer; font-weight: 700; color: #205864; padding: 12px 0 }
+#adventure.journal .collection-actions { display: flex; flex-wrap: wrap; grid-column: 1/-1; gap: 8px }
+#adventure.journal .collection-actions button { margin: 0; padding: 8px; width: auto; flex: 1 0 auto; justify-items: center; font-size: 15px }
+#adventure.journal .collection-actions button:first-child { border: 1px solid #317a76 }
+#adventure.journal .collection-art { display: block; width: 100%; aspect-ratio: 1; background: url('./collections.svg') 0 0 / 400% 200% no-repeat; filter: drop-shadow(1px 3px 2px #05182844) }
+#adventure.journal .collection-sheet .collection-art { transform: rotate(-5deg) }
+#adventure.journal .collection-photo, #adventure.journal .collection-sketch {
+    aspect-ratio: 1.66; background: white; object-fit: cover;
+    border: 4px solid #fffdf8; border-bottom-width: 8px;
+}
+#adventure.journal .collection-sheet .collection-sketch { transform: rotate(4deg) }
+#adventure.journal .collection-register { background-position: 33.333% 0 }
+#adventure.journal .collection-inventory { background-position: 66.667% 0 }
+#adventure.journal .collection-bottle { background-position: 100% 0 }
+#adventure.journal .collection-gold { background-position: 0 100% }
+#adventure.journal .collection-key { background-position: 33.333% 100% }
+#adventure.journal .collection-coffee { background-position: 66.667% 100% }
+#adventure.journal .collection-chair { background-position: 100% 100% }
+#adventure.journal .collection-cabinet {
+    display: grid; grid-template-columns: repeat(auto-fit,minmax(min(116px,100%),1fr)); gap: 6px;
+    background: #041c2b; border: 1px solid #8fc4cb66; border-radius: 12px; padding: 7px; margin-bottom: 12px;
+}
+#adventure.journal .collection-cabinet .collection-slot {
+    display: grid; justify-items: center; align-content: start; gap: 4px; color: #bdd4de; margin: 0;
+    border: 0; border-radius: 6px; padding: 10px 5px; font: 14px/1.3 'Segoe UI',sans-serif; text-align: center;
+    background: radial-gradient(ellipse at 50% 0,#154357,#09283a); box-shadow: inset 0 -4px #2b5365;
+}
+#adventure.journal .collection-cabinet button.collection-slot { box-shadow: inset 0 -4px #c69954; color: white }
+#adventure.journal .collection-cabinet button b { color: #ffdb71 }
+#adventure.journal .collection-cabinet button:hover { background: #1b5263 }
+#adventure.journal .collection-slot .collection-art { width: min(90%,94px) }
+#adventure.journal .collection-unknown { background: #051b2a; border: 2px dashed #427388; border-radius: 50% 50% 12% 12%; display: grid; place-items: center }
+#adventure.journal .collection-unknown::before { content: '?'; color: #668fa2; font: bold 44px Georgia,serif }

@@ -1,0 +1,79 @@
+{
+  "id": "buoy-03",
+  "order": 3,
+  "title": "AI i din arbetsvardag",
+  "intro": "AI kan vara ett stöd för både praktiska och administrativa uppgifter. Du kan exempelvis använda AI för att komma igång med en text, skapa en checklista eller göra information enklare att förstå.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b03-q01",
+      "type": "multi_select",
+      "prompt": "Vilka uppgifter passar som AI-stöd? Välj alla som passar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Självständigt avgöra ett hyresgästärende utan mänsklig granskning."
+        },
+        {
+          "id": "b",
+          "text": "Förbättra ett informationsmejl utan skyddsvärda uppgifter."
+        },
+        {
+          "id": "c",
+          "text": "Ta fram idéer till en presentation."
+        },
+        {
+          "id": "d",
+          "text": "Skapa ett förslag på en arbetschecklista."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "feedbackCorrect": "AI passar bra för utkast, idéer och struktur. Ansvariga personer behöver fortfarande granska resultat och fatta beslut.",
+      "feedbackIncorrect": "Försök igen. AI passar bra för utkast, idéer och struktur. Ansvariga personer behöver fortfarande granska resultat och fatta beslut."
+    },
+    {
+      "id": "b03-q02",
+      "type": "true_false",
+      "prompt": "Du behöver kunna programmera för att använda en vanlig AI-chatt i arbetet.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "false"
+      ],
+      "feedbackCorrect": "Du kan använda en AI-chatt genom att skriva frågor och instruktioner på vanligt språk.",
+      "feedbackIncorrect": "Försök igen. Du kan använda en AI-chatt genom att skriva frågor och instruktioner på vanligt språk."
+    },
+    {
+      "id": "b03-q03",
+      "type": "comparison",
+      "prompt": "Du vill göra en lång, tillåten informationstext lättare för hyresgäster att förstå. Vilken användning av AI är lämpligast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Be AI förenkla språket och kontrollera sedan att innebörden är oförändrad."
+        },
+        {
+          "id": "b",
+          "text": "Be AI ändra innehållet fritt och använd resultatet direkt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "feedbackCorrect": "AI kan förbättra läsbarheten, men du behöver säkerställa att viktig information och innebörd finns kvar.",
+      "feedbackIncorrect": "Försök igen. AI kan förbättra läsbarheten, men du behöver säkerställa att viktig information och innebörd finns kvar."
+    }
+  ]
+}

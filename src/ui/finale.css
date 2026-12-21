@@ -1,0 +1,27 @@
+#adventure .house-files { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr)); gap:8px }
+#adventure .house-files button { padding:12px; margin:0; background:#f9f1d9; color:#12394b; border-left:5px solid #bc9164; border-radius:4px; align-content:start; gap:4px }
+#adventure .house-files button:hover, #adventure .house-files button:focus-visible { background:#ffdf93 }
+#adventure .house-files button:disabled { text-decoration:line-through; opacity:.6 }
+#adventure .house-files button + button { min-height:44px; padding:6px; background:#dfd2b1; justify-content:center }
+#adventure .house-files .hint:empty { display:none }
+#adventure .house-files span { font-size:14px }
+#adventure .clue-list summary { cursor:pointer; color:#8df9e8; padding:10px 0; font-weight:700 }
+#adventure .clue-list section { padding:10px 14px; margin-bottom:5px }
+#adventure .original-plan { display:block; border:7px solid #eee2bd; margin:10px auto; box-shadow:0 5px 12px #00192766 }
+#adventure .final-badge { margin:14px auto; width:84px; aspect-ratio:1; display:grid; place-items:center; border-radius:50%; border:5px double #92601b; color:#603f0e; background:linear-gradient(125deg,#d88d29,#fff0a7,#ecb541); font:48px Georgia,serif; box-shadow:0 0 0 5px #ffdb7140 }
+@media(prefers-reduced-motion:no-preference) {
+    #adventure .original-plan { animation:unfold-plan .48s ease-out }
+    #adventure .final-badge { animation:unfold-plan .32s ease-out }
+    @keyframes unfold-plan { from { transform:scaleY(.1); opacity:.35 } }
+}
+#chart .island-choice button:disabled { background:#23495a; color:#d9f4f1; cursor:default }
+
+#adventure .last-lead { border-left: 6px solid #efaa38; background: #fff3ce; margin: 12px 0 4px }
+#adventure .last-lead b { font: bold 21px Georgia,serif }
+#adventure .jubilee { position: relative; isolation: isolate; overflow: hidden; text-align: center; padding: 12px; border: 1px solid #c8ab60; border-radius: 12px; background: radial-gradient(ellipse at 50% 35%,#24695e,#082c41 85%) }
+#adventure .jubilee b { display: block; font: bold 25px Georgia,serif; color: #ffe6a0; margin: 18px 0 4px }
+#adventure .jubilee p { margin: 0 0 6px; font-variant-numeric: tabular-nums }
+#adventure .jubilee h2 { margin: 12px 0 2px; font-size: 15px; color: #ffe6a0 }
+#adventure .jubilee-confetti { position: absolute; inset: 0; pointer-events: none; z-index: -1 }
+#adventure .jubilee-confetti i { position: absolute; top: 80%; width: 7px; height: 12px; opacity: 0 }
+#adventure .jubilee-confetti i:nth-child(3n) { width: 9px; height: 9px; border-radius: 50% }

@@ -1,0 +1,79 @@
+{
+  "id": "buoy-05",
+  "order": 5,
+  "title": "Ge AI en bra instruktion",
+  "intro": "En instruktion till AI kallas ofta prompt. Beskriv vad du vill uppnå, ge relevant sammanhang och ange gärna målgrupp, ton och längd. Tydliga instruktioner ger bättre förutsättningar för ett användbart svar.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b05-q01",
+      "type": "comparison",
+      "prompt": "Vilken instruktion ger bäst förutsättningar för ett användbart informationsmejl till hyresgäster?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skriv ett mejl."
+        },
+        {
+          "id": "b",
+          "text": "Skriv ett kort och vänligt informationsmejl till hyresgäster om planerat underhåll. Använd enkel svenska och hitta inte på datum eller tider."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "feedbackCorrect": "Den andra instruktionen beskriver syfte, målgrupp, ton och viktiga begränsningar.",
+      "feedbackIncorrect": "Försök igen. Den andra instruktionen beskriver syfte, målgrupp, ton och viktiga begränsningar."
+    },
+    {
+      "id": "b05-q02",
+      "type": "multi_select",
+      "prompt": "Vad kan vara bra att ange i en instruktion? Välj alla som passar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vad du vill uppnå."
+        },
+        {
+          "id": "b",
+          "text": "Relevant sammanhang och målgrupp."
+        },
+        {
+          "id": "c",
+          "text": "Så många orelaterade detaljer som möjligt."
+        },
+        {
+          "id": "d",
+          "text": "Önskad ton, längd eller format."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "feedbackCorrect": "Ett tydligt mål, relevant kontext och önskat format hjälper AI att anpassa sitt svar.",
+      "feedbackIncorrect": "Försök igen. Ett tydligt mål, relevant kontext och önskat format hjälper AI att anpassa sitt svar."
+    },
+    {
+      "id": "b05-q03",
+      "type": "true_false",
+      "prompt": "En tydlig instruktion garanterar att AI:s svar blir korrekt.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "false"
+      ],
+      "feedbackCorrect": "Tydlighet förbättrar förutsättningarna, men även ett välformulerat uppdrag kan ge felaktiga svar.",
+      "feedbackIncorrect": "Försök igen. Tydlighet förbättrar förutsättningarna, men även ett välformulerat uppdrag kan ge felaktiga svar."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+#helm, .touch-help { display: none }
+@media (pointer: coarse), (any-pointer: coarse) and (max-width: 1050px) {
+    body { --pad: clamp(52px,15vw,66px); --bottom: max(12px,env(safe-area-inset-bottom)) }
+    .controls, .map-key, #interact kbd, .keyboard-help { display: none }
+    .touch-help { display: block }
+    #helm {
+        position: fixed;
+        inset: auto max(12px,env(safe-area-inset-right)) var(--bottom) max(12px,env(safe-area-inset-left));
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        pointer-events: none;
+    }
+    #helm > div { display: grid; grid-template-columns: repeat(2,var(--pad)); gap: 8px }
+    #helm button {
+        width: 100%;
+        height: var(--pad);
+        border-radius: 32%;
+        padding: 0;
+        font: 700 14px 'Segoe UI', sans-serif;
+        pointer-events: auto;
+        touch-action: none;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        -webkit-tap-highlight-color: transparent;
+        background: #06283be6;
+    }
+    #helm svg { width: 30px; stroke-width: 3 }
+    #helm [data-drive=KeyW] { color: #63ebd5 }
+    #helm [data-drive=ShiftLeft] { color: #ffdb71 }
+    #helm button.held { color: #06283b; background: #63ebd5 }
+    footer { bottom: calc(var(--bottom) + 2 * var(--pad) + 18px) }
+    .dial { width: 86px }
+    .dial strong { font-size: 23px }
+    #open-map { width: 104px }
+    @media (max-height: 580px) and (min-width: 420px) {
+        body { --pad: 48px }
+        header { inset: 6px 12px auto }
+        .dial { width: 68px }
+        .dial strong { font-size: 18px }
+        .dial small { font-size: 8px; margin-top: 1px }
+        #open-map { width: 78px; padding: 3px }
+        #compass { top: auto; bottom: calc(var(--bottom) + 38px); left: 50%; right: auto; transform: translateX(-50%); padding: 5px 9px }
+        #tape { width: 100px }
+        #guide { top: auto; bottom: var(--bottom); font-size: 12px; height: 32px }
+        #interact { top: 36%; max-width: 56vw; font-size: 13px }
+    }
+    @media (max-width: 365px) {
+        #compass { padding-inline: 6px }
+        #tape { width: 58px }
+    }
+}
+
+#walk-pad { display: none }
+#island-info { background: #062b40f5; text-align: left }
+#island-info small { color: #63ebd5; text-transform: uppercase }
+#island-info h1 { margin-top: 6px; font-size: 24px }
+#island-info p { font-size: 17px; line-height: 1.55 }
+#island-info.archive-note {
+    margin: auto auto max(14px,3vh); padding: 17px 21px; max-height: 88dvh;
+    background: #fff3d9; color: #332e27; border: 4px double #ad9069; border-radius: 5px;
+    box-shadow: 0 8px 26px #06172366;
+}
+#island-info.archive-note::backdrop { background: #031c311c }
+#island-info.archive-note small { color: #803929 }
+#island-info.archive-note h1 { font: bold 23px Georgia,serif }
+#island-info.archive-note p { font: 16px/1.38 Georgia,serif; margin: 8px 0 12px }
+#island-info.archive-note button { background: #193e47; color: white; border-radius: 4px }
+@media (min-width: 880px) {
+    #island-info.archive-note { margin: auto 3vw auto auto; width: min(32vw,380px) }
+}
+body.walking #game canvas { touch-action: none }
+@media (any-pointer: coarse), (pointer: coarse) {
+    body.walking #walk-help { display: none }
+    body.walking:not(.sitting) #walk-pad {
+        position: fixed; display: flex; align-items: center; justify-content: space-between;
+        inset: auto max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));
+        pointer-events: none;
+    }
+    #walk-pad button { touch-action: none; pointer-events: auto; user-select: none; -webkit-touch-callout: none }
+    #stick { width: clamp(96px,26vmin,132px); height: auto; aspect-ratio: 1; background: #06283b99; padding: 0; border: 2px solid #ffffff85 }
+    #stick i { width: 36%; aspect-ratio: 1; border-radius: 50%; background: #63ebd5; box-shadow: 0 2px 10px #041f3280 }
+    #run { width: 72px; height: 72px; font: 700 15px 'Segoe UI',sans-serif }
+    #run.held { background: #63ebd5; color: #06283b }
+    body.walking footer { bottom: calc(clamp(96px,26vmin,132px) + 26px) }
+    body.walking #open-map { width: clamp(72px,20vmin,112px) }
+    body.walking #dock { bottom: max(38%,130px); max-width: 60vw; padding: 0 12px; font-size: 14px }
+}

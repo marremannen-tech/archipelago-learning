@@ -1,0 +1,74 @@
+* { box-sizing: border-box }
+body { margin: 0; overflow: hidden; background: #addcf3; font: 15px 'Segoe UI', sans-serif; color: white; user-select: none }
+canvas { display: block }
+header, footer { position: fixed; inset: 26px 30px auto; display: flex; align-items: center; gap: 10px }
+.brand { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 23px; font-weight: 750; line-height: 1.1; color: #073249; letter-spacing: -.9px }
+.brand img { width: 58px; height: auto }
+small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 3px; margin-top: 5px }
+button, .dial, .controls, aside, dialog { color: white; border: 1px solid #ffffff47; background: #041f32d9; box-shadow: 0 5px 20px #08294022; backdrop-filter: blur(12px) }
+button { border-radius: 50%; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer }
+button:hover, button[aria-pressed=true] { background: #095567 }
+button svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+aside { position: fixed; right: 30px; top: 82px; padding: 10px; font: clamp(10px,3vw,13px)/1.4 Consolas, monospace; white-space: pre; border-radius: 14px; pointer-events: none }
+footer { inset: auto 30px 26px; align-items: end; justify-content: space-between }
+.dial { position: relative; border-radius: 50%; width: 156px; aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center }
+.dial svg { position: absolute; inset: 0; transform: rotate(138deg); fill: none; stroke-width: 5; stroke-linecap: round }
+.dial circle:last-child { clip-path: polygon(0 0,46% 0,50% 50%,100% 49%,100% 100%,0 100%) }
+strong { font-size: 41px; line-height: 1.1; letter-spacing: -1px; font-variant-numeric: tabular-nums }
+.dial small { color: #65efd7; letter-spacing: 2px }
+.controls { display: flex; gap: 20px; border-radius: 16px; padding: 14px 20px; font-weight: 500; font-size: 14px }
+span { display: flex; align-items: center; gap: 7px }
+kbd { border: 1px solid #ffffff5e; background: #ffffff17; box-shadow: 0 2px #ffffff42; padding: 4px 7px; min-width: 26px; text-align: center; border-radius: 6px; font: 600 13px 'Segoe UI', sans-serif }
+dialog { text-align: center; border-radius: 24px; padding: 30px }
+.graphics { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 18px 0; flex-wrap: wrap }
+#quality { font: inherit; background: #103c52; color: white; border: 1px solid #ffffff70; border-radius: 9px; padding: 8px }
+.sound-settings { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; accent-color: #63ebd5 }
+.sound-settings label { display: flex; align-items: center; gap: 6px; min-height: 36px; cursor: pointer }
+#sound-enabled { width: 18px; height: 18px }
+#volume { width: min(34vw,140px) }
+#sound-status:empty { display: none }
+dialog::backdrop { background: #031c3155 }
+h1 { margin: 0 }
+dialog button, #interact { background: #63ebd5; color: #073249; width: 100%; border-radius: 12px; font: inherit; font-weight: bold }
+dialog button:hover, #interact:hover { background: #a4ffec }
+#interact { position: fixed; left: 50%; top: 39%; transform: translate(-50%,-50%); width: auto; height: auto; padding: 11px 20px; border-radius: 30px }
+#interact:not([hidden]) { display: flex; gap: 10px; align-items: center }
+button[hidden], body:has(dialog[open]) #interact { display: none !important }
+#interact kbd { color: white; background: #073249 }
+dialog { max-width: min(440px,92vw); line-height: 1.5 }
+#lesson { text-align: left; background: #062b40f5; font-size: 16px }
+#lesson small, #lesson b { color: #63ebd5 }
+#lesson h1 { font-size: 27px; margin-top: 6px }
+@media(max-width: 560px) {
+    #interact { top: 43%; white-space: nowrap }
+}
+@media(max-width: 760px), (max-height: 580px) {
+    header { inset: 12px 12px auto }
+    footer { inset: auto 12px 12px }
+    .dial { width: 102px }
+    strong { font-size: 26px }
+    .controls { display: grid; grid-template-columns: auto auto; padding: 10px; gap: 8px; font-size: 12px }
+    kbd { min-width: 19px; padding: 2px 4px; font-size: 11px }
+    .brand { font-size: 18px; gap: 6px }
+    small { font-size: 9px }
+}
+@media(max-width: 370px) { .controls { grid-template-columns: auto } }
+#dock, #walk-help {
+    position: fixed; left: 50%; transform: translateX(-50%);
+    width: max-content; max-width: 94vw; border-radius: 16px;
+}
+#dock {
+    bottom: 116px; padding: 0 20px; background: #63ebd5; color: #073249;
+    font: 700 16px 'Segoe UI', sans-serif; z-index: 2;
+}
+#dock:disabled { background: #06283bed; color: white; cursor: default }
+#walk-help { display: none; bottom: 26px; align-items: center }
+#walk-help b { color: #63ebd5 }
+body.walking footer { justify-content: flex-end }
+body.walking #walk-help { display: flex; flex-wrap: wrap; justify-content: center }
+body.walking .dial, body.walking footer .controls, body.walking #helm,
+body.walking #guide:not(.quest), body:has(dialog[open]) #dock { display: none !important }
+@media(max-width: 1080px) {
+    body.walking #walk-help { left: 12px; transform: none; max-width: calc(100vw - 200px); gap: 8px }
+    #dock { bottom: 36% }
+}

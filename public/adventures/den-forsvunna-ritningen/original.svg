@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title description">
+<title id="title">Öfver Skärgården · År 1800</title>
+<desc id="description">En handritad översikt över åtta öar med berg, skogar, grund, segelfartyg och en kompassros.</desc>
+<defs>
+ <radialGradient id="sea"><stop stop-color="#e4e9ce"/><stop offset=".74" stop-color="#c9d9be"/><stop offset="1" stop-color="#9eb8a8"/></radialGradient>
+ <linearGradient id="paper" x2=".2" y2="1"><stop stop-color="#efdaa2"/><stop offset=".5" stop-color="#fff2c6"/><stop offset="1" stop-color="#d9bb7e"/></linearGradient>
+ <pattern id="waves" width="38" height="23" patternUnits="userSpaceOnUse"><path d="M0 6q5-3 10 0t10 0 M18 18q5-3 10 0t10 0" fill="none" stroke="#366b6d" opacity=".23"/></pattern>
+ <pattern id="rule" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H24V24H0Z" fill="#f6e4b4"/><path d="M0 0H12V12H0ZM12 12H24V24H12Z" fill="#584935"/></pattern>
+ <pattern id="trees" width="26" height="24" patternUnits="userSpaceOnUse"><path d="M5 2l-4 9h8zM18 10l-5 10h10zM5 11v3m13 6v3" fill="#90a36c" stroke="#566346" stroke-width="1"/></pattern>
+ <path id="isle" d="M-55 -12Q-73 -35 -43 -33L-31 -48 -13 -39Q3 -55 16 -39L34 -36 40 -25Q67 -28 58 -12L68 0 50 9 54 22 37 21Q28 41 13 29L0 48 -11 36 -31 42 -33 26 -57 29 -51 17 -69 7Z"/>
+ <g id="land" stroke-linejoin="round">
+  <use href="#isle" fill="none" stroke="#346568" stroke-width="12" opacity=".42"/>
+  <use href="#isle" fill="none" stroke="#c7d8bc" stroke-width="10"/>
+  <use href="#isle" fill="none" stroke="#49787a" stroke-width="6"/>
+  <use href="#isle" fill="#e9cc8f" stroke="#443e2e" stroke-width="1.7"/>
+  <use href="#isle" transform="scale(.89)" fill="url(#trees)" stroke="#897145"/>
+  <path d="M-36 13l16-24 8 9L1 -22 15 3 21 -5 36 15Z" fill="#c3a36e" stroke="#514837"/>
+  <path d="M-34 12l14-23 -7 22m14-6L1 -22 -6 30M9 9L21 -5 16 11" fill="#fff0bc" stroke="#6a583b"/>
+ </g>
+ <g id="ship" stroke="#493f2a" stroke-width="2" stroke-linejoin="round"><path d="M-31 5L29 7 15 17H-18Z" fill="#985c34"/><path d="M0 6V-44l18 5 -18 3" fill="#b44931"/><path d="M-4-33Q-10-11-25 0H-4ZM4-30Q26-18 23 1L4-3Z" fill="#fff1c7"/><path d="M-36 18H30M-21 23H14"/></g>
+ <g id="ray" stroke="#5d452a" stroke-width="1.5"><path d="M-8 0L0 -67 8 0Z" fill="#fff0bf"/><path d="M0 0V-67L8 0Z" fill="#99452c"/></g>
+</defs>
+<rect width="960" height="640" fill="url(#paper)"/>
+<rect x="15" y="15" width="930" height="610" fill="url(#rule)" stroke="#473d28" stroke-width="3"/>
+<rect x="26" y="26" width="908" height="588" fill="url(#sea)" stroke="#413c28" stroke-width="2"/>
+<rect x="26" y="26" width="908" height="588" fill="url(#waves)"/>
+<g stroke="#416564" stroke-width=".9" opacity=".5"><path d="M29 155H931M29 319H931M29 485H931M245 26V614M490 26V614M735 26V614M26 550L930 70M26 49L930 565M380 27L750 614M27 322L932 187"/></g>
+<g fill="#98824c" stroke="#524a35" stroke-width="1.4">
+ <path d="M265 92l-6 8 12 2 5-7ZM291 71l-8 7 7 5 10-7ZM731 327l5 12 15-5-4-11ZM706 355l7 6 9-6-9-4ZM421 442l-9 9 9 7 12-9ZM625 246l-8 9 20 4 3-7ZM581 547l-3 9 24-5-3-7ZM176 379l-7 10 12 3 4-9Z"/>
+</g>
+<g>
+ <use href="#land" transform="translate(431 93) rotate(-12) scale(.63 .83)"/>
+ <use href="#land" transform="translate(569 220) rotate(26) scale(1.17 .98)"/>
+ <use href="#land" transform="translate(351 263) rotate(-45) scale(1.25 1.07)"/>
+ <use href="#land" transform="translate(519 313) rotate(23) scale(.51 .55)"/>
+ <use href="#land" transform="translate(423 348) rotate(-25) scale(.67 .8)"/>
+ <use href="#land" transform="translate(677 408) rotate(62) scale(1.04 1.11)"/>
+ <use href="#land" transform="translate(277 435) rotate(-51) scale(.91 .74)"/>
+ <use href="#land" transform="translate(504 518) rotate(12) scale(1.2 .91)"/>
+</g>
+<g fill="none" stroke="#7c5133" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"><path d="M327 555Q365 454 477 425T568 338Q545 288 473 266T438 155"/></g>
+<use href="#ship" transform="translate(150 283) rotate(-5)"/><use href="#ship" transform="translate(781 257) scale(.82)"/>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#3f412d">
+ <g transform="translate(189 117)"><path d="M-134-58H134L147-41 140-1 146 40 126 61H-126L-146 40 -140-1 -147-41Z" fill="url(#paper)" stroke="#714f30" stroke-width="3"/><path d="M-124-50H124M-124 53H124" stroke="#765a38"/><text y="-24" font-size="16" letter-spacing="4">RITNING</text><text y="8" font-size="30" font-style="italic">öfver Skärgården</text><text y="40" font-size="26">År 1800</text></g>
+ <g transform="translate(810 138)"><circle r="57" fill="#f7e1a8" stroke="#604729" stroke-width="2"/><circle r="49" fill="none" stroke="#604729" stroke-width="5" stroke-dasharray="1 5.4"/>
+  <use href="#ray" transform="rotate(0) scale(1)"/>
+  <use href="#ray" transform="rotate(45) scale(0.62)"/>
+  <use href="#ray" transform="rotate(90) scale(1)"/>
+  <use href="#ray" transform="rotate(135) scale(0.62)"/>
+  <use href="#ray" transform="rotate(180) scale(1)"/>
+  <use href="#ray" transform="rotate(225) scale(0.62)"/>
+  <use href="#ray" transform="rotate(270) scale(1)"/>
+  <use href="#ray" transform="rotate(315) scale(0.62)"/>
+  <circle r="7" fill="#dbac54" stroke="#5d452a"/><g font-size="19"><text y="-74">N</text><text y="88">S</text><text x="-80" y="6">V</text><text x="80" y="6">Ö</text></g></g>
+ <g font-style="italic" font-size="19" letter-spacing="3" fill="#34575a"><text x="545" y="135">Norra sundet</text><text x="265" y="348">Västerfjärden</text><text x="555" y="414">Sundet</text><text x="779" y="309">Östra leden</text></g>
+ <path d="M90 548h168m-168-6v13m42-13v13m42-13v13m42-13v13m42-13v13" fill="none" stroke="#564433" stroke-width="2"/><text x="174" y="577" font-size="15" font-style="italic">Skärgårdens arkiv</text>
+</g>
+<path d="M480 26V614M26 319H934" stroke="#865f32" stroke-width="5" opacity=".1"/>
+</svg>

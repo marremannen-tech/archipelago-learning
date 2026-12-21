@@ -1,0 +1,109 @@
+.journal-icon { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none }
+#voyage-tools { position: fixed; left: 26px; top: 98px; display: grid; gap: 8px; justify-items: start; pointer-events: none }
+#voyage-tools button { pointer-events: auto; display: flex; gap: 9px; align-items: center; justify-content: start; width: max-content; min-width: 144px; padding: 0 14px; border-radius: 22px; color: #cafff4; font: 700 14px 'Segoe UI',sans-serif; background: #042639ed }
+#voyage-tools button:hover { background: #125268 }
+#voyage-tools kbd { margin-left: auto; font-size: 11px }
+#voyage-tools #receiver.unread { background: #ffdb71; color: #06283b; padding: 4px 14px 4px 5px; border-radius: 28px; height: auto; text-align: left; max-width: 213px }
+#receiver.unread .journal-icon { display: none }
+#voyage-tools #receiver img { width: 44px; height: 44px; flex: none }
+#voyage-tools #receiver img[hidden] { display: none }
+@media(max-width:950px) {
+    #voyage-tools { left: 12px; top: 85px }
+    #voyage-tools button { min-width: 112px; padding: 0 10px; font-size: 13px }
+    #voyage-tools kbd { display: none }
+    #voyage-tools #receiver.unread { max-width: 164px; font-size: 12px }
+}
+@media(max-width:760px) {
+    #voyage-tools { top: 66px }
+    #voyage-tools #receiver.unread { max-width: 146px }
+}
+@media(max-width:640px) and (min-height:501px) {
+    #voyage-tools { gap: 56px }
+    #voyage-tools #receiver.unread { max-width: 210px }
+}
+@media(max-width:640px) and (min-height:501px) and (max-height:620px) {
+    body:has(#voyage-tools) #interact:not([hidden]) { top: max(50%,264px) }
+}
+@media(max-width:950px) and (max-height:500px) {
+    body:has(#voyage-tools) #interact:not([hidden]) { top: max(43%,150px) }
+    #voyage-tools { display:flex; align-items:start; top:58px; gap:6px }
+    #voyage-tools #receiver.unread { max-width: 180px }
+}
+#adventure.journal[open] {
+    display:grid; grid-template-columns: 216px minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto;
+    width:min(940px,96vw); max-width:96vw; height:min(760px,92dvh); max-height:96dvh; padding:0;
+    border-radius:20px; border:1px solid #86dace66; background:#06283b; overflow:hidden; box-shadow:0 24px 90px #02142088;
+}
+#adventure.journal::backdrop { background:#02192885 }
+#adventure.journal .journal-top, #adventure.journal .journal-scores { grid-column:1/-1; display:flex; align-items:center; gap:18px; background:#041f31; padding:12px 18px 12px 24px }
+#adventure.journal .journal-top { border-bottom:1px solid #caeee62b }
+.journal-top b { display:flex; align-items:center; gap:12px; color:#83ffe3; font: bold 23px Georgia,serif }
+.journal-top b svg { width:26px; height:26px }
+.journal-top span { color:#b6d5de; padding-left:18px; border-left:1px solid #b6d5de50; font-size:14px }
+#adventure.journal .journal-top .leave { position:static; margin-left:auto; background:#ffffff10; border-radius:50%; flex:none }
+#adventure.journal .journal-toggle { display:none }
+.journal-menu, .journal-body { overflow:auto; overscroll-behavior:contain; scrollbar-color:#408087 #06283b; scrollbar-width:thin; min-width:0 }
+.journal-menu { padding:10px 12px 18px; background:#072437; border-right:1px solid #caeee620 }
+#adventure.journal .journal-menu small { margin:18px 12px 8px; color:#9abcc7; font-size:11px; font-weight:700 }
+.journal-menu hr { margin:16px 10px; border:0; border-top:1px solid #caeee628 }
+#adventure .journal-link, #adventure .journal-toggle, #adventure .journal-back { background:transparent; border:0; box-shadow:none; color:#e4f3f7; font-size:15px; font-weight:600; margin:0; padding:10px 12px }
+#adventure .journal-link { display:flex; gap:10px; align-items:center; text-align:left; margin-bottom:3px }
+#adventure .journal-link b { margin-left:auto; font-size:12px; color:#83ffe3; font-variant-numeric:tabular-nums }
+#adventure .journal-link[aria-current] { background:#97f6e3; color:#072d3e }
+#adventure .journal-link[aria-current] b { color:inherit }
+#adventure .journal-link:disabled { opacity:.5; cursor:default }
+#adventure .journal-link:not([aria-current]):enabled:hover, #adventure .journal-toggle:hover, #adventure .journal-back:hover { background:#205064 }
+#adventure .journal-back { display:flex; align-items:center; gap:8px; width:fit-content; margin:0 0 8px; color:#83ffe3 }
+#adventure:not(.journal):not(.radio-panel):has(.journal-back) { padding-top:0 }
+#adventure .detail-tools { display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:2; background:#06283b; padding:6px 0; margin-bottom:10px }
+#adventure .detail-tools :is(.leave,.journal-back) { position:static; margin:0 }
+#adventure .journal-body { padding:clamp(16px,3vw,32px); background:linear-gradient(125deg,#0b3549,#06283b 70%); overflow-wrap:anywhere }
+#adventure .journal-body h1 { font: bold clamp(25px,3.1vw,34px)/1.15 Georgia,serif; margin:0 0 16px; color:#fff7e6 }
+#adventure .journal-body > h2 { margin:23px 0 10px; font-size:18px }
+#adventure .journal-body p { line-height:1.45 }
+.journal-progress { display:grid; grid-template-columns:1fr auto; align-items:center; gap:9px; margin:0 0 20px; font-size:14px; color:#c5e2ea }
+.journal-progress span { color:#83ffe3; font-weight:bold }
+.journal-progress progress { width:100%; grid-column:1/-1; height:9px; accent-color:#63ebd5; border:none; border-radius:8px; overflow:hidden; background:#021c2c }
+.journal-progress progress::-webkit-progress-bar { background:#021c2c }
+.journal-progress progress::-webkit-progress-value { background:#63ebd5; border-radius:8px }
+#adventure .journey-active { padding:18px; background:linear-gradient(125deg,#145464,#0c3a4f); border:1px solid #5cc8bf88; border-left:4px solid #ffdb71; border-radius:14px }
+#adventure .journey-active small { color:#ffdb71; font-size:11px; letter-spacing:1.4px; font-weight:bold; margin:0 }
+#adventure .journey-active h2 { margin:6px 0; font-size:21px }
+#adventure .journey-active p { margin:7px 0 10px }
+#adventure .journey-active .paper { margin:10px 0 }
+#adventure .journey-actions { display:flex; gap:8px; flex-wrap:wrap }
+#adventure .journey-actions button { flex:1 1 160px; font-size:15px; text-align:center; justify-items:center }
+#adventure .journey-row { display:flex; align-items:center; gap:12px; margin:8px 0; padding:13px 16px; border:1px solid #9ee4e831; border-radius:12px; color:#f4fbfc; background:#113e53; font-size:15px; font-weight:500; text-align:left; line-height:1.35 }
+#adventure button.journey-row:hover { background:#1a5467; border-color:#83ffe3 }
+#adventure .journey-row span { margin-left:auto; color:#acdfeb; font-size:13px; text-align:right }
+#adventure .journey-row i { color:#83ffe3; font:24px/1 Georgia,serif }
+#adventure .journey-row.done { color:#a8c9d1; background:#06273a }
+#adventure .journey-row.done span { color:#83ffe3 }
+#adventure .journey-row.current { border-color:#ffdb71 }
+#adventure .journey-row.current span { color:#ffdb71 }
+#adventure.journal .journal-scores { border-top:1px solid #caeee62b; justify-content:space-evenly; font-size:14px; color:#b6d5de; font-variant-numeric:tabular-nums }
+.journal-scores b { color:#ffdf90; white-space:nowrap }
+#adventure.journal :focus-visible, #adventure .journal-back:focus-visible { outline:3px solid #ffdb71; outline-offset:-3px }
+@media(max-width:700px) {
+    #adventure.journal[open] { grid-template-columns:minmax(0,1fr); height:96dvh; border-radius:14px }
+    #adventure.journal .journal-top, #adventure.journal .journal-scores { padding:8px 12px; gap:6px }
+    #adventure.journal .journal-top .leave { margin-left:0 }
+    #adventure.journal.menu-open .journal-top b { display:none }
+    #adventure.journal.menu-open .journal-top .journal-toggle { margin:0 auto 0 0 }
+    .journal-top b { font-size:18px; gap:6px }
+    .journal-top span { display:none }
+    #adventure.journal .journal-toggle { display:flex; align-items:center; gap:6px; width:auto; margin-left:auto; padding-inline:8px; color:#83ffe3 }
+    #adventure.journal:not(.menu-open) .journal-menu, #adventure.journal.menu-open .journal-body { display:none }
+    #adventure .journal-menu { padding:6px 14px 12px }
+    #adventure .journal-link { min-height:48px }
+    #adventure .journal-menu small { margin:10px 12px 6px }
+    #adventure .journey-row { flex-wrap:wrap; gap:6px; padding:12px }
+    #adventure .journey-row b { flex:1 1 50% }
+    #adventure .journey-row span { max-width:40% }
+    #adventure .journey-active { padding:14px }
+    #adventure.journal .journal-scores span { flex-direction:column; gap:1px; font-size:12px }
+}
+@media(max-height:500px) {
+    #adventure.journal .journal-top, #adventure.journal .journal-scores { padding-block:4px }
+    #voyage-tools { top:58px }
+}

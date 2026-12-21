@@ -1,0 +1,22 @@
+#adventure .source-list { margin: 12px 0; padding: 0; border: 0; display: grid; gap: 8px }
+#adventure .source-list legend { padding: 0 0 10px; font-weight: 700 }
+#adventure .source-list label { display: flex; gap: 12px; align-items: center; padding: 10px 14px; background: #123e52; border: 1px solid #ffffff42; border-radius: 10px; cursor: pointer }
+#adventure .source-list label:has(:checked) { border-color: #7af6d8; background: #14575b }
+#adventure .source-list input { flex: none; width: 20px; height: 20px; accent-color: #7af6d8 }
+#adventure .source-list p { color: #d2e7ed; margin: 2px 0 0; font-size: 14px }
+#adventure .archive-pair .paper { padding: 12px }
+#adventure .archive-mark { position: relative; text-align: left; justify-items: start; padding: 9px; background: #fffdf5; color: #173847; border: 1px solid #527580; box-shadow: none }
+#adventure .archive-mark:hover { background: #fff0bd }
+#adventure .archive-mark span { font-size: 14px; font-weight: 400; margin-top: 4px }
+#adventure .archive-proof { border-radius: 8px; padding: 16px; background: #e5f7e9; color: #123e3a; border-left: 6px solid #41cda1 }
+#adventure .archive-proof h2 { font-size: clamp(19px,4vw,24px); margin-top: 5px }
+#adventure .archive-proof p { margin: 8px 0 0 }
+#adventure .archive-mark[aria-pressed=true] { background: #ffe18b; border-style: solid }
+#adventure .archive-mark[aria-pressed=true]::before { content: '✓'; position: absolute; right: 12px; top: 8px }
+#chart:has(.island-choice:not(:empty)) { width: min(94vw,560px,max(320px,100dvh - 290px)) }
+#adventure button:disabled { opacity: .55; cursor: default }
+#adventure .lookout { margin: 10px auto 16px; background: #f9eedc; padding: 10px; color: #263b41; box-shadow: 2px 5px 12px #00182580 }
+#adventure .lookout canvas { width: 100%; aspect-ratio: 3/2 }
+#adventure .lookout figcaption { padding: 10px 4px 0; font: italic 16px Georgia,serif }
+#adventure .lookout.old canvas { filter: sepia(.64) saturate(.76) contrast(.88) }
+#adventure .lookout.old { transform: rotate(-1deg) }

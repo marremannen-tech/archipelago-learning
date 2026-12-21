@@ -1,0 +1,760 @@
+{
+  "1": {
+    "title": "Vad är AI?",
+    "text": "AI står för artificiell intelligens. AI-system kan bland annat känna igen mönster, bearbeta information och ge förslag. Det finns AI i många olika tjänster som vi använder i vardagen.",
+    "task": "① Vilket använder AI – en vanlig digital klocka, ett verktyg som sammanfattar text med AI eller en ficklampa? ② Sant eller falskt? AI kan ge förslag utifrån mönster. ③ Är AI en enda app eller ett samlingsnamn för flera tekniker?",
+    "questions": [
+      {
+        "id": "b01-q01",
+        "type": "single_select",
+        "prompt": "Vilket är ett exempel på AI?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En vanlig digital klocka."
+          },
+          {
+            "id": "b",
+            "text": "Ett AI-verktyg som sammanfattar en text."
+          },
+          {
+            "id": "c",
+            "text": "En vanlig ficklampa."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "AI kan bearbeta text och hjälpa dig att sammanfatta innehållet.",
+        "feedbackIncorrect": "Försök igen. AI kan bearbeta text och hjälpa dig att sammanfatta innehållet."
+      },
+      {
+        "id": "b01-q02",
+        "type": "true_false",
+        "prompt": "AI kan känna igen mönster i information och använda dem för att ge förslag.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "Mönsterigenkänning är en vanlig förmåga hos AI-system.",
+        "feedbackIncorrect": "Försök igen. Mönsterigenkänning är en vanlig förmåga hos AI-system."
+      },
+      {
+        "id": "b01-q03",
+        "type": "single_select",
+        "prompt": "Vilket påstående beskriver AI bäst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En teknik som kan hjälpa till att utföra olika uppgifter."
+          },
+          {
+            "id": "b",
+            "text": "En enda app som fungerar likadant överallt."
+          },
+          {
+            "id": "c",
+            "text": "Ett system som alltid tänker och förstår som en människa."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "AI är ett samlingsbegrepp för olika tekniker och system, inte en enda app eller mänsklig intelligens.",
+        "feedbackIncorrect": "Försök igen. AI är ett samlingsbegrepp för olika tekniker och system, inte en enda app eller mänsklig intelligens."
+      }
+    ]
+  },
+  "2": {
+    "title": "Generativ AI",
+    "text": "Generativ AI kan skapa nytt innehåll utifrån dina instruktioner, exempelvis text, bilder och sammanfattningar. Resultatet är ett förslag som behöver granskas.",
+    "task": "① Vad kan generativ AI skapa? Ge två exempel. ② Sant eller falskt? Svaren kommer alltid från en kontrollerad faktadatabas. ③ Vilka uppgifter klarar en AI-chatt – skriva mejlutkast, föreslå rubriker, garantera korrekta fakta eller sammanfatta en tillåten text?",
+    "questions": [
+      {
+        "id": "b02-q01",
+        "type": "single_select",
+        "prompt": "Vad kan generativ AI hjälpa dig att skapa?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bara färdiga mallar som redan finns sparade."
+          },
+          {
+            "id": "b",
+            "text": "Bara matematiska beräkningar."
+          },
+          {
+            "id": "c",
+            "text": "Nya textutkast, bilder och sammanfattningar."
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "feedbackCorrect": "Generativ AI kan skapa olika slags innehåll beroende på vilken modell och tjänst du använder.",
+        "feedbackIncorrect": "Försök igen. Generativ AI kan skapa olika slags innehåll beroende på vilken modell och tjänst du använder."
+      },
+      {
+        "id": "b02-q02",
+        "type": "true_false",
+        "prompt": "Generativ AI hämtar alltid sina svar från en kontrollerad faktadatabas.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "false"
+        ],
+        "feedbackCorrect": "Generativ AI skapar svar utifrån bland annat inlärda mönster och tillgänglig kontext. Uppgifter kan därför vara felaktiga.",
+        "feedbackIncorrect": "Försök igen. Generativ AI skapar svar utifrån bland annat inlärda mönster och tillgänglig kontext. Uppgifter kan därför vara felaktiga."
+      },
+      {
+        "id": "b02-q03",
+        "type": "multi_select",
+        "prompt": "Vilka uppgifter kan en textbaserad generativ AI hjälpa till med? Välj alla som passar.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Skriva ett första mejlutkast."
+          },
+          {
+            "id": "b",
+            "text": "Ge förslag på rubriker."
+          },
+          {
+            "id": "c",
+            "text": "Garantera att samtliga uppgifter i ett svar är korrekta."
+          },
+          {
+            "id": "d",
+            "text": "Sammanfatta en text som du får dela."
+          }
+        ],
+        "correctOptionIds": [
+          "a",
+          "b",
+          "d"
+        ],
+        "feedbackCorrect": "AI kan skapa och bearbeta text, men kan inte garantera att allt innehåll stämmer.",
+        "feedbackIncorrect": "Försök igen. AI kan skapa och bearbeta text, men kan inte garantera att allt innehåll stämmer."
+      }
+    ]
+  },
+  "3": {
+    "title": "AI i din arbetsvardag",
+    "text": "AI kan vara ett stöd för både praktiska och administrativa uppgifter. Du kan exempelvis använda AI för att komma igång med en text, skapa en checklista eller göra information enklare att förstå.",
+    "task": "① Vilka uppgifter passar för AI – avgöra ett hyresgästärende på egen hand, förbättra ett mejl utan känsliga uppgifter, föreslå idéer eller skapa en checklista? ② Måste du kunna programmera för att chatta med AI? ③ Hur ser du till att en förenklad text till hyresgästerna behåller sin betydelse?",
+    "questions": [
+      {
+        "id": "b03-q01",
+        "type": "multi_select",
+        "prompt": "Vilka uppgifter passar som AI-stöd? Välj alla som passar.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Självständigt avgöra ett hyresgästärende utan mänsklig granskning."
+          },
+          {
+            "id": "b",
+            "text": "Förbättra ett informationsmejl utan skyddsvärda uppgifter."
+          },
+          {
+            "id": "c",
+            "text": "Ta fram idéer till en presentation."
+          },
+          {
+            "id": "d",
+            "text": "Skapa ett förslag på en arbetschecklista."
+          }
+        ],
+        "correctOptionIds": [
+          "b",
+          "c",
+          "d"
+        ],
+        "feedbackCorrect": "AI passar bra för utkast, idéer och struktur. Ansvariga personer behöver fortfarande granska resultat och fatta beslut.",
+        "feedbackIncorrect": "Försök igen. AI passar bra för utkast, idéer och struktur. Ansvariga personer behöver fortfarande granska resultat och fatta beslut."
+      },
+      {
+        "id": "b03-q02",
+        "type": "true_false",
+        "prompt": "Du behöver kunna programmera för att använda en vanlig AI-chatt i arbetet.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "false"
+        ],
+        "feedbackCorrect": "Du kan använda en AI-chatt genom att skriva frågor och instruktioner på vanligt språk.",
+        "feedbackIncorrect": "Försök igen. Du kan använda en AI-chatt genom att skriva frågor och instruktioner på vanligt språk."
+      },
+      {
+        "id": "b03-q03",
+        "type": "comparison",
+        "prompt": "Du vill göra en lång, tillåten informationstext lättare för hyresgäster att förstå. Vilken användning av AI är lämpligast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Be AI förenkla språket och kontrollera sedan att innebörden är oförändrad."
+          },
+          {
+            "id": "b",
+            "text": "Be AI ändra innehållet fritt och använd resultatet direkt."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "AI kan förbättra läsbarheten, men du behöver säkerställa att viktig information och innebörd finns kvar.",
+        "feedbackIncorrect": "Försök igen. AI kan förbättra läsbarheten, men du behöver säkerställa att viktig information och innebörd finns kvar."
+      }
+    ]
+  },
+  "4": {
+    "title": "Lär känna Intric",
+    "text": "Intric är en plattform där AI-modeller, chattar, assistenter, kunskapskällor och verktyg kan samlas. Tänk på Intric som en verkstad: du beskriver vad du vill göra och använder de verktyg som finns tillgängliga för uppgiften.",
+    "task": "① Är Intric en AI-modell, en plattform eller en plats enbart för dokument? ② Kan samma plattform erbjuda flera modeller? ③ Vad behöver du kontrollera innan du använder en funktion i Intric på jobbet?",
+    "questions": [
+      {
+        "id": "b04-q01",
+        "type": "single_select",
+        "prompt": "Vad är Intric?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En enskild AI-modell."
+          },
+          {
+            "id": "b",
+            "text": "En plattform för AI-användning och AI-baserade lösningar."
+          },
+          {
+            "id": "c",
+            "text": "Enbart ett verktyg för att lagra dokument."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "Intric är en plattform som kan samla olika AI-modeller, funktioner och kunskapskällor.",
+        "feedbackIncorrect": "Försök igen. Intric är en plattform som kan samla olika AI-modeller, funktioner och kunskapskällor."
+      },
+      {
+        "id": "b04-q02",
+        "type": "true_false",
+        "prompt": "En AI-plattform kan erbjuda flera olika AI-modeller i samma miljö.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "Olika modeller kan erbjudas inom samma plattform, beroende på konfiguration och behörighet.",
+        "feedbackIncorrect": "Försök igen. Olika modeller kan erbjudas inom samma plattform, beroende på konfiguration och behörighet."
+      },
+      {
+        "id": "b04-q03",
+        "type": "single_select",
+        "prompt": "Vad behöver du tänka på när du använder Intric i arbetet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Att plattformen automatiskt godkänner alla uppgifter som du skriver in."
+          },
+          {
+            "id": "b",
+            "text": "Att du inte behöver kontrollera svar när du använder en arbetsplattform."
+          },
+          {
+            "id": "c",
+            "text": "Att följa organisationens riktlinjer och använda funktioner som du har rätt att använda."
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "feedbackCorrect": "En godkänd plattform ersätter inte reglerna för informationshantering eller din egen kontroll av svaren.",
+        "feedbackIncorrect": "Försök igen. En godkänd plattform ersätter inte reglerna för informationshantering eller din egen kontroll av svaren."
+      }
+    ]
+  },
+  "5": {
+    "title": "Ge AI en bra instruktion",
+    "text": "En instruktion till AI kallas ofta prompt. Beskriv vad du vill uppnå, ge relevant sammanhang och ange gärna målgrupp, ton och längd. Tydliga instruktioner ger bättre förutsättningar för ett användbart svar.",
+    "task": "① Vilken instruktion är tydligast – ”Skriv ett mejl” eller ”Skriv kort och vänligt till hyresgäster om underhåll. Använd enkel svenska och hitta inte på tider”? ② Vilka andra uppgifter kan hjälpa AI att anpassa mejlet? ③ Garanterar en tydlig instruktion ett korrekt svar?",
+    "questions": [
+      {
+        "id": "b05-q01",
+        "type": "comparison",
+        "prompt": "Vilken instruktion ger bäst förutsättningar för ett användbart informationsmejl till hyresgäster?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Skriv ett mejl."
+          },
+          {
+            "id": "b",
+            "text": "Skriv ett kort och vänligt informationsmejl till hyresgäster om planerat underhåll. Använd enkel svenska och hitta inte på datum eller tider."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "Den andra instruktionen beskriver syfte, målgrupp, ton och viktiga begränsningar.",
+        "feedbackIncorrect": "Försök igen. Den andra instruktionen beskriver syfte, målgrupp, ton och viktiga begränsningar."
+      },
+      {
+        "id": "b05-q02",
+        "type": "multi_select",
+        "prompt": "Vad kan vara bra att ange i en instruktion? Välj alla som passar.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vad du vill uppnå."
+          },
+          {
+            "id": "b",
+            "text": "Relevant sammanhang och målgrupp."
+          },
+          {
+            "id": "c",
+            "text": "Så många orelaterade detaljer som möjligt."
+          },
+          {
+            "id": "d",
+            "text": "Önskad ton, längd eller format."
+          }
+        ],
+        "correctOptionIds": [
+          "a",
+          "b",
+          "d"
+        ],
+        "feedbackCorrect": "Ett tydligt mål, relevant kontext och önskat format hjälper AI att anpassa sitt svar.",
+        "feedbackIncorrect": "Försök igen. Ett tydligt mål, relevant kontext och önskat format hjälper AI att anpassa sitt svar."
+      },
+      {
+        "id": "b05-q03",
+        "type": "true_false",
+        "prompt": "En tydlig instruktion garanterar att AI:s svar blir korrekt.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "false"
+        ],
+        "feedbackCorrect": "Tydlighet förbättrar förutsättningarna, men även ett välformulerat uppdrag kan ge felaktiga svar.",
+        "feedbackIncorrect": "Försök igen. Tydlighet förbättrar förutsättningarna, men även ett välformulerat uppdrag kan ge felaktiga svar."
+      }
+    ]
+  },
+  "6": {
+    "title": "Bygg vidare på svaret",
+    "text": "Du behöver inte få ett perfekt svar direkt. Du kan be AI att förtydliga, korta ned, utveckla eller ändra ett svar. Ge konkret återkoppling på det du vill förbättra.",
+    "task": "① Vad är tydligast – ”Gör texten bättre” eller ”Korta texten till högst 100 ord, behåll viktig information och förenkla språket”? ② Kan du ändra tonen i samma chatt? ③ Vad skriver du om AI har missförstått vem texten är till för?",
+    "questions": [
+      {
+        "id": "b06-q01",
+        "type": "comparison",
+        "prompt": "AI har skrivit en för lång text. Vilken följdinstruktion är tydligast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gör texten bättre."
+          },
+          {
+            "id": "b",
+            "text": "Korta ned texten till högst 100 ord, behåll viktig information och använd ett enklare språk."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "En konkret följdinstruktion berättar både vad som ska ändras och vad som ska behållas.",
+        "feedbackIncorrect": "Försök igen. En konkret följdinstruktion berättar både vad som ska ändras och vad som ska behållas."
+      },
+      {
+        "id": "b06-q02",
+        "type": "true_false",
+        "prompt": "Du kan be AI att ändra ton eller struktur i ett tidigare svar utan att börja om från början i samma chatt.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "En AI-chatt kan normalt använda tillgänglig konversationshistorik när du ger följdinstruktioner.",
+        "feedbackIncorrect": "Försök igen. En AI-chatt kan normalt använda tillgänglig konversationshistorik när du ger följdinstruktioner."
+      },
+      {
+        "id": "b06-q03",
+        "type": "single_select",
+        "prompt": "AI har missförstått målgruppen. Vad är ett bra nästa steg?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Förklara vem texten är avsedd för och be AI anpassa svaret."
+          },
+          {
+            "id": "b",
+            "text": "Upprepa exakt samma instruktion utan förtydligande."
+          },
+          {
+            "id": "c",
+            "text": "Använd svaret utan ändringar."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "Förtydliga det som saknas eller blivit fel så att AI kan anpassa resultatet.",
+        "feedbackIncorrect": "Försök igen. Förtydliga det som saknas eller blivit fel så att AI kan anpassa resultatet."
+      }
+    ]
+  },
+  "7": {
+    "title": "Vad får du dela med AI?",
+    "text": "Dela bara den information som behövs för uppgiften och som får behandlas i den aktuella AI-tjänsten. Följ organisationens riktlinjer för informationssäkerhet och personuppgifter. Är du osäker, kontrollera vad som gäller innan du delar något.",
+    "task": "① Vad gör du med onödiga personuppgifter i ett brev innan du ber AI förbättra det? ② Får du ladda upp ett dokument i vilken AI-tjänst som helst bara för att du får läsa det? ③ Vad delar minst information i ett allmänt brev – platshållare för datum och adress eller hela hyresgästlistan?",
+    "questions": [
+      {
+        "id": "b07-q01",
+        "type": "single_select",
+        "prompt": "Du vill förbättra formuleringen i ett brev. Underlaget innehåller personuppgifter som inte behövs för uppgiften. Vad bör du göra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dela hela underlaget eftersom AI behöver så mycket information som möjligt."
+          },
+          {
+            "id": "b",
+            "text": "Be AI att radera uppgifterna efteråt."
+          },
+          {
+            "id": "c",
+            "text": "Ta bort onödiga uppgifter och säkerställ att återstående information får delas."
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "feedbackCorrect": "Dela minsta möjliga mängd information och kontrollera att den är tillåten i den tjänst du använder.",
+        "feedbackIncorrect": "Försök igen. Dela minsta möjliga mängd information och kontrollera att den är tillåten i den tjänst du använder."
+      },
+      {
+        "id": "b07-q02",
+        "type": "true_false",
+        "prompt": "Om ett dokument är tillgängligt för dig på jobbet innebär det automatiskt att du får ladda upp det i vilken AI-tjänst som helst.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "false"
+        ],
+        "feedbackCorrect": "Behörighet att läsa ett dokument är inte samma sak som tillåtelse att dela det med en AI-tjänst.",
+        "feedbackIncorrect": "Försök igen. Behörighet att läsa ett dokument är inte samma sak som tillåtelse att dela det med en AI-tjänst."
+      },
+      {
+        "id": "b07-q03",
+        "type": "comparison",
+        "prompt": "Vilken instruktion delar minst onödig information när du vill ha hjälp med ett generellt informationsbrev?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Skriv ett vänligt informationsbrev om planerat underhåll. Använd platshållare för datum och adress."
+          },
+          {
+            "id": "b",
+            "text": "Skriv ett informationsbrev med hela hyresgästlistan, personnummer och privata ärendeanteckningar som underlag."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "En generell text kan ofta tas fram utan verkliga personuppgifter eller privata ärendeuppgifter.",
+        "feedbackIncorrect": "Försök igen. En generell text kan ofta tas fram utan verkliga personuppgifter eller privata ärendeuppgifter."
+      }
+    ]
+  },
+  "8": {
+    "title": "Kan du lita på AI?",
+    "text": "AI kan skapa övertygande svar som innehåller fel eller påhittade uppgifter. Läs därför alltid igenom och kontrollera innehållet innan du använder det, särskilt när det gäller datum, regler, siffror eller beslut.",
+    "task": "① AI har lagt till ett datum för underhåll som saknas i ditt underlag. Hur kontrollerar du det? ② Sant eller falskt? Även ett välskrivet svar kan innehålla fel. ③ Vem ansvarar för att granska mejlet innan det skickas?",
+    "questions": [
+      {
+        "id": "b08-q01",
+        "type": "single_select",
+        "prompt": "AI har lagt till ett datum för ett underhållsarbete som du inte har angett. Vad gör du?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kontrollerar datumet mot det faktiska underlaget och rättar eller tar bort det vid behov."
+          },
+          {
+            "id": "b",
+            "text": "Antar att datumet stämmer eftersom svaret låter säkert."
+          },
+          {
+            "id": "c",
+            "text": "Ber AI bekräfta datumet och använder det utan annan kontroll."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "Kontrollera uppgifter mot en tillförlitlig källa. En upprepad bekräftelse från AI är inte en oberoende kontroll.",
+        "feedbackIncorrect": "Försök igen. Kontrollera uppgifter mot en tillförlitlig källa. En upprepad bekräftelse från AI är inte en oberoende kontroll."
+      },
+      {
+        "id": "b08-q02",
+        "type": "true_false",
+        "prompt": "Ett välskrivet och övertygande AI-svar kan innehålla fel.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "Språklig kvalitet är inte ett bevis på att uppgifterna är korrekta.",
+        "feedbackIncorrect": "Försök igen. Språklig kvalitet är inte ett bevis på att uppgifterna är korrekta."
+      },
+      {
+        "id": "b08-q03",
+        "type": "single_select",
+        "prompt": "Vem ansvarar för att granska innehållet innan du använder ett AI-genererat mejlutkast i arbetet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "AI-modellen."
+          },
+          {
+            "id": "b",
+            "text": "Du som använder innehållet, enligt organisationens ansvarsfördelning."
+          },
+          {
+            "id": "c",
+            "text": "Ingen, om texten skapats av en godkänd AI-tjänst."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "AI är ett stöd. Du behöver kontrollera innehållet före användning och följa den ansvarsfördelning som gäller i arbetet.",
+        "feedbackIncorrect": "Försök igen. AI är ett stöd. Du behöver kontrollera innehållet före användning och följa den ansvarsfördelning som gäller i arbetet."
+      }
+    ]
+  },
+  "9": {
+    "title": "Mer än bara en chatt",
+    "text": "I Intric kan AI-assistenter anpassas för specifika arbetsuppgifter. En assistent kan kombinera instruktioner, AI-modell, kunskapskällor och verktyg. En Space är en samarbetsyta där resurser kan organiseras och delas utifrån behörigheter.",
+    "task": "① Vad kan en kunskapskälla bidra med när en assistent svarar? ② Är en Space i Intric en modell, en samarbetsyta eller en instruktion? ③ Sant eller falskt? Du kan ange både uppgift och begränsningar i assistentens instruktion.",
+    "questions": [
+      {
+        "id": "b09-q01",
+        "type": "single_select",
+        "prompt": "Vad är syftet med en kunskapskälla som kopplas till en AI-assistent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Att automatiskt ge alla användare tillgång till all information."
+          },
+          {
+            "id": "b",
+            "text": "Att ersätta behovet av instruktioner helt."
+          },
+          {
+            "id": "c",
+            "text": "Att tillhandahålla relevant underlag som assistenten kan använda."
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "feedbackCorrect": "Kunskapskällor kan hjälpa assistenten att basera svar på relevant material, men svaren behöver fortfarande kontrolleras.",
+        "feedbackIncorrect": "Försök igen. Kunskapskällor kan hjälpa assistenten att basera svar på relevant material, men svaren behöver fortfarande kontrolleras."
+      },
+      {
+        "id": "b09-q02",
+        "type": "single_select",
+        "prompt": "Vad beskriver en Space i Intric bäst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En samarbetsyta där AI-resurser kan organiseras och delas med rätt behörigheter."
+          },
+          {
+            "id": "b",
+            "text": "En enskild AI-modell."
+          },
+          {
+            "id": "c",
+            "text": "En instruktion som bara bestämmer längden på ett svar."
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "feedbackCorrect": "En Space används för att organisera och samarbeta kring resurser inom plattformen.",
+        "feedbackIncorrect": "Försök igen. En Space används för att organisera och samarbeta kring resurser inom plattformen."
+      },
+      {
+        "id": "b09-q03",
+        "type": "true_false",
+        "prompt": "Instruktionen till en AI-assistent kan beskriva dess uppgift, hur den ska svara och vilka begränsningar den ska följa.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "Instruktionen är en viktig del av hur assistentens beteende och arbetsuppgift utformas.",
+        "feedbackIncorrect": "Försök igen. Instruktionen är en viktig del av hur assistentens beteende och arbetsuppgift utformas."
+      }
+    ]
+  },
+  "10": {
+    "title": "Redo att använda AI",
+    "text": "Du har nu fått en introduktion till AI och Intric. Kom ihåg tre grundprinciper: var tydlig med vad du behöver, dela bara tillåten information och kontrollera AI:s svar innan du använder det.",
+    "task": "① I vilken ordning skulle du kontrollera underlaget, instruera AI och granska texten? ② Kan du förbättra instruktionen om svaret inte passar? ③ Vilka vanor tar du med dig – granska fakta, lita på att AI kan alla interna regler, vara tydlig eller begränsa vad du delar?",
+    "questions": [
+      {
+        "id": "b10-q01",
+        "type": "single_select",
+        "prompt": "Vilken arbetsgång är bäst när du använder AI för att skriva en informationstext?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dela underlaget, kopiera svaret och använd det direkt."
+          },
+          {
+            "id": "b",
+            "text": "Kontrollera att underlaget får delas, ge en tydlig instruktion och granska resultatet."
+          },
+          {
+            "id": "c",
+            "text": "Be AI själv bestämma vilken information som får delas och godkänna slutresultatet."
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "feedbackCorrect": "Trygg AI-användning handlar både om informationen du delar, instruktionen du ger och kontrollen av resultatet.",
+        "feedbackIncorrect": "Försök igen. Trygg AI-användning handlar både om informationen du delar, instruktionen du ger och kontrollen av resultatet."
+      },
+      {
+        "id": "b10-q02",
+        "type": "true_false",
+        "prompt": "När AI inte ger det svar du behöver kan du förbättra instruktionen och försöka igen.",
+        "options": [
+          {
+            "id": "true",
+            "text": "Sant"
+          },
+          {
+            "id": "false",
+            "text": "Falskt"
+          }
+        ],
+        "correctOptionIds": [
+          "true"
+        ],
+        "feedbackCorrect": "Följdfrågor och förtydliganden är en naturlig del av arbetet med AI.",
+        "feedbackIncorrect": "Försök igen. Följdfrågor och förtydliganden är en naturlig del av arbetet med AI."
+      },
+      {
+        "id": "b10-q03",
+        "type": "multi_select",
+        "prompt": "Vilka principer ska du ta med dig när du använder AI i arbetet? Välj alla som passar.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kontrollera att innehållet stämmer före användning."
+          },
+          {
+            "id": "b",
+            "text": "Utgå från att AI alltid vet vilka interna regler som gäller."
+          },
+          {
+            "id": "c",
+            "text": "Beskriv tydligt vad du behöver."
+          },
+          {
+            "id": "d",
+            "text": "Dela bara den information som behövs och som är tillåten."
+          }
+        ],
+        "correctOptionIds": [
+          "a",
+          "c",
+          "d"
+        ],
+        "feedbackCorrect": "Tydliga instruktioner, trygg informationshantering och granskning är grunden för ansvarsfull AI-användning.",
+        "feedbackIncorrect": "Försök igen. Tydliga instruktioner, trygg informationshantering och granskning är grunden för ansvarsfull AI-användning."
+      }
+    ]
+  }
+}

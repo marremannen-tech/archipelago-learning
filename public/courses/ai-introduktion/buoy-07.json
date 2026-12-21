@@ -1,0 +1,73 @@
+{
+  "id": "buoy-07",
+  "order": 7,
+  "title": "Vad får du dela med AI?",
+  "intro": "Dela bara den information som behövs för uppgiften och som får behandlas i den aktuella AI-tjänsten. Följ organisationens riktlinjer för informationssäkerhet och personuppgifter. Är du osäker, kontrollera vad som gäller innan du delar något.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b07-q01",
+      "type": "single_select",
+      "prompt": "Du vill förbättra formuleringen i ett brev. Underlaget innehåller personuppgifter som inte behövs för uppgiften. Vad bör du göra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dela hela underlaget eftersom AI behöver så mycket information som möjligt."
+        },
+        {
+          "id": "b",
+          "text": "Be AI att radera uppgifterna efteråt."
+        },
+        {
+          "id": "c",
+          "text": "Ta bort onödiga uppgifter och säkerställ att återstående information får delas."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "feedbackCorrect": "Dela minsta möjliga mängd information och kontrollera att den är tillåten i den tjänst du använder.",
+      "feedbackIncorrect": "Försök igen. Dela minsta möjliga mängd information och kontrollera att den är tillåten i den tjänst du använder."
+    },
+    {
+      "id": "b07-q02",
+      "type": "true_false",
+      "prompt": "Om ett dokument är tillgängligt för dig på jobbet innebär det automatiskt att du får ladda upp det i vilken AI-tjänst som helst.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "false"
+      ],
+      "feedbackCorrect": "Behörighet att läsa ett dokument är inte samma sak som tillåtelse att dela det med en AI-tjänst.",
+      "feedbackIncorrect": "Försök igen. Behörighet att läsa ett dokument är inte samma sak som tillåtelse att dela det med en AI-tjänst."
+    },
+    {
+      "id": "b07-q03",
+      "type": "comparison",
+      "prompt": "Vilken instruktion delar minst onödig information när du vill ha hjälp med ett generellt informationsbrev?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skriv ett vänligt informationsbrev om planerat underhåll. Använd platshållare för datum och adress."
+        },
+        {
+          "id": "b",
+          "text": "Skriv ett informationsbrev med hela hyresgästlistan, personnummer och privata ärendeanteckningar som underlag."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "feedbackCorrect": "En generell text kan ofta tas fram utan verkliga personuppgifter eller privata ärendeuppgifter.",
+      "feedbackIncorrect": "Försök igen. En generell text kan ofta tas fram utan verkliga personuppgifter eller privata ärendeuppgifter."
+    }
+  ]
+}

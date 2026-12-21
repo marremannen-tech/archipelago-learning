@@ -1,0 +1,38 @@
+{
+  "start": [116, -160],
+  "startAim": [63, -108],
+  "islands": [
+    { "position": [-17, -43], "radius": 16, "height": 2.15, "angle": 22, "seed": 391, "kind": "andebol",
+      "paths": [[[2,7.6],[1.35,6.6],[0,5.8]], [[0,6.25],[-2.8,6.3],[-3.4,4.6],[-5.7,4.2],[-6.5,2.4],[-6.65,-2.5],[-5.7,-4.4],[-1,-4.6],[5.3,-4.35],[6.3,-3],[6.35,2.8],[5.9,4.1],[3.3,4.5],[2.65,6],[1.35,6.6]]],
+      "dock": { "name": "Ändebol", "object": { "kind": "bench", "at": [-1.7,8], "range": 2.1, "eye": 3.39 }, "berth": [6.9, 19], "landing": [3.8, 18], "radius": 7, "maxKnots": 3 } },
+    { "position": [24, -61], "radius": 12, "height": 2.4, "angle": -24, "seed": 812, "kind": "light", "flag": true },
+    { "position": [-43, -108], "radius": 28, "height": 3.35, "angle": 65, "seed": 40, "kind": "lakeside",
+      "paths": [[[1.9,22],[1.2,19],[1,15],[0,12],[-2.3,9],[-2.6,5.65]], [[0,12],[4.4,9],[5.9,5.9],[5.65,1],[4.9,-4],[5.6,-9],[4.3,-11.7],[2.9,-12.1],[1.35,-12.25]]],
+      "dock": { "name": "Tallön", "berth": [7.05, 30.5], "landing": [1.94, 30.5], "radius": 6, "maxKnots": 3 } },
+    { "position": [46, -139], "radius": 24, "height": 3.3, "angle": -42, "seed": 94, "kind": "village", "office": {
+        "title": "Förvaltarens arkivskåp",
+        "text": "Mellan arbetsordrar och gamla fastighetskort hänger flera tomma mappar. På den sista sitter en lapp: ”Arkivflytten: Låt originalen ligga kvar i sina fodral. / Förvaltaren”"
+      },
+      "paths": [[[-0.7,7.9],[-3,7.3],[-6.3,5.8],[-8.9,4.4],[-9.35,2.8]], [[-3,7.3],[-4.7,5],[-4.1,2.3],[-4.05,-2.5],[-3.2,-5.1],[1.9,-5.4],[4.3,-4.3],[4.7,1],[3.8,5],[0.7,6.2]]],
+      "dock": { "name": "Skärgårdsbyn", "berth": [-5.7, 28.64], "landing": [-2.4, 28.44], "radius": 6, "maxKnots": 3 } },
+    { "position": [78, 4], "radius": 23, "height": 4.6, "angle": -85, "seed": 217, "kind": "english-house", "frontAngle": 79,
+      "paths": [[[-0.72,8.8],[-3,7.3],[-6.7,6.35],[-8.6,4.2],[-8.8,-3.6],[-8,-7.3],[-5.1,-8.1],[4.8,-8],[8,-7],[8.65,-4],[8.7,2.5],[7.1,4.8],[5,6.1],[2.5,7.5],[0.72,8.8]]],
+      "dock": { "name": "Engelska huset", "object": { "kind": "sign", "at": [2.74,3.75], "range": 1.8, "title": "Engelska huset 3", "text": "Här vajar skärgårdens flagga. Vid husgaveln sitter en klocka." }, "berth": [-5.7, 27.75], "landing": [-2.4, 28.4], "radius": 5, "maxKnots": 3 } },
+    { "position": [15, 78], "radius": 21, "height": 3.6, "angle": 190, "seed": 716, "kind": "village", "robot": true,
+      "paths": [[[-0.7,7],[-2.9,6.6],[-5.8,5.2],[-7.95,4.1],[-8.2,2.8]], [[-2.9,6.6],[-3.95,5.1]], [[0.7,5.4],[2.1,5.8],[2.6,6.94]], [[0.7,9.3],[1.8,9],[3.55,8.65],[4.35,6.9],[4.15,2],[4.7,-2.9],[3.2,-5],[0,-5.2]]],
+      "dock": { "name": "Robotbyn", "object": { "kind": "robot", "at": [-4.55,4.05], "range": 2.8, "title": "Ett tips från roboten", "text": "Vill du ha ett tydligare AI-svar? Säg vem du skriver för och hur kort texten ska vara. Prova: ”Förklara för en ny hyresgäst hur tvättstugan bokas. Skriv tre korta steg.” Kontrollera sedan att stegen stämmer." }, "berth": [5.7, 26.06], "landing": [2.4, 25.86], "radius": 6, "maxKnots": 3 } },
+    { "position": [-77, 30], "radius": 18, "height": 3, "angle": 110, "seed": 161, "kind": "plankan" }
+  ],
+  "stations": [
+    { "id": 1, "position": [-66, 79] },
+    { "id": 2, "position": [-109, 21] },
+    { "id": 3, "position": [-13, -12] },
+    { "id": 4, "position": [-92, -98] },
+    { "id": 5, "position": [-5, -131] },
+    { "id": 6, "position": [85, -139] },
+    { "id": 7, "position": [44, -72] },
+    { "id": 8, "position": [119, 12] },
+    { "id": 9, "position": [25, 46] },
+    { "id": 10, "position": [3, 119] }
+  ]
+}

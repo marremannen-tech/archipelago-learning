@@ -1,0 +1,8 @@
+{
+    "pixelBudget": 2073600,
+    "levels": [
+        { "label": "Hög", "scale": 1, "segments": 208, "trees": 110 },
+        { "label": "Mellan", "scale": 0.85, "segments": 160, "trees": 95 },
+        { "label": "Låg", "scale": 0.7, "segments": 128, "trees": 80 }
+    ]
+}

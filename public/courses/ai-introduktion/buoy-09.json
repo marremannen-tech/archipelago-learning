@@ -1,0 +1,77 @@
+{
+  "id": "buoy-09",
+  "order": 9,
+  "title": "Mer än bara en chatt",
+  "intro": "I Intric kan AI-assistenter anpassas för specifika arbetsuppgifter. En assistent kan kombinera instruktioner, AI-modell, kunskapskällor och verktyg. En Space är en samarbetsyta där resurser kan organiseras och delas utifrån behörigheter.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b09-q01",
+      "type": "single_select",
+      "prompt": "Vad är syftet med en kunskapskälla som kopplas till en AI-assistent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Att automatiskt ge alla användare tillgång till all information."
+        },
+        {
+          "id": "b",
+          "text": "Att ersätta behovet av instruktioner helt."
+        },
+        {
+          "id": "c",
+          "text": "Att tillhandahålla relevant underlag som assistenten kan använda."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "feedbackCorrect": "Kunskapskällor kan hjälpa assistenten att basera svar på relevant material, men svaren behöver fortfarande kontrolleras.",
+      "feedbackIncorrect": "Försök igen. Kunskapskällor kan hjälpa assistenten att basera svar på relevant material, men svaren behöver fortfarande kontrolleras."
+    },
+    {
+      "id": "b09-q02",
+      "type": "single_select",
+      "prompt": "Vad beskriver en Space i Intric bäst?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En samarbetsyta där AI-resurser kan organiseras och delas med rätt behörigheter."
+        },
+        {
+          "id": "b",
+          "text": "En enskild AI-modell."
+        },
+        {
+          "id": "c",
+          "text": "En instruktion som bara bestämmer längden på ett svar."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "feedbackCorrect": "En Space används för att organisera och samarbeta kring resurser inom plattformen.",
+      "feedbackIncorrect": "Försök igen. En Space används för att organisera och samarbeta kring resurser inom plattformen."
+    },
+    {
+      "id": "b09-q03",
+      "type": "true_false",
+      "prompt": "Instruktionen till en AI-assistent kan beskriva dess uppgift, hur den ska svara och vilka begränsningar den ska följa.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "true"
+      ],
+      "feedbackCorrect": "Instruktionen är en viktig del av hur assistentens beteende och arbetsuppgift utformas.",
+      "feedbackIncorrect": "Försök igen. Instruktionen är en viktig del av hur assistentens beteende och arbetsuppgift utformas."
+    }
+  ]
+}

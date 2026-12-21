@@ -1,0 +1,83 @@
+{
+  "id": "buoy-10",
+  "order": 10,
+  "title": "Redo att använda AI",
+  "intro": "Du har nu fått en introduktion till AI och Intric. Kom ihåg tre grundprinciper: var tydlig med vad du behöver, dela bara tillåten information och kontrollera AI:s svar innan du använder det.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b10-q01",
+      "type": "single_select",
+      "prompt": "Vilken arbetsgång är bäst när du använder AI för att skriva en informationstext?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dela underlaget, kopiera svaret och använd det direkt."
+        },
+        {
+          "id": "b",
+          "text": "Kontrollera att underlaget får delas, ge en tydlig instruktion och granska resultatet."
+        },
+        {
+          "id": "c",
+          "text": "Be AI själv bestämma vilken information som får delas och godkänna slutresultatet."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "feedbackCorrect": "Trygg AI-användning handlar både om informationen du delar, instruktionen du ger och kontrollen av resultatet.",
+      "feedbackIncorrect": "Försök igen. Trygg AI-användning handlar både om informationen du delar, instruktionen du ger och kontrollen av resultatet."
+    },
+    {
+      "id": "b10-q02",
+      "type": "true_false",
+      "prompt": "När AI inte ger det svar du behöver kan du förbättra instruktionen och försöka igen.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "true"
+      ],
+      "feedbackCorrect": "Följdfrågor och förtydliganden är en naturlig del av arbetet med AI.",
+      "feedbackIncorrect": "Försök igen. Följdfrågor och förtydliganden är en naturlig del av arbetet med AI."
+    },
+    {
+      "id": "b10-q03",
+      "type": "multi_select",
+      "prompt": "Vilka principer ska du ta med dig när du använder AI i arbetet? Välj alla som passar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontrollera att innehållet stämmer före användning."
+        },
+        {
+          "id": "b",
+          "text": "Utgå från att AI alltid vet vilka interna regler som gäller."
+        },
+        {
+          "id": "c",
+          "text": "Beskriv tydligt vad du behöver."
+        },
+        {
+          "id": "d",
+          "text": "Dela bara den information som behövs och som är tillåten."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "feedbackCorrect": "Tydliga instruktioner, trygg informationshantering och granskning är grunden för ansvarsfull AI-användning.",
+      "feedbackIncorrect": "Försök igen. Tydliga instruktioner, trygg informationshantering och granskning är grunden för ansvarsfull AI-användning."
+    }
+  ]
+}

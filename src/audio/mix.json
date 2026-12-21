@@ -1,0 +1,20 @@
+{
+    "theme": 0.16,
+    "passage": 0.34,
+    "motor": 0.22,
+    "wind": 0.10,
+    "water": 0.1615,
+    "wood": 0.23,
+    "path": 0.20,
+    "grass": 0.15,
+    "splash": 0.24,
+    "gull": 0.065,
+    "bird": 0.047,
+    "paper": 0.085,
+    "stamp": 0.14,
+    "hinge": 0.11,
+    "shut": 0.15,
+    "drawer": 0.20,
+    "radio": 0.26,
+    "chime": 0.043
+}

@@ -1,0 +1,65 @@
+{
+  "publisher": "SKÄRGÅRDSARKIVET",
+  "archiveName": "Archipelago Learning",
+  "subtitle": "Den försvunna ritningen",
+  "pages": [
+    {
+      "title": "Skärgården firar 100 år",
+      "caption": "Sundet mellan våra öar",
+      "text": [
+        "Det är onsdag morgon. Om bara tre dagar firar vi att vi förvaltat öarna tillsammans i hundra år. På lördag öppnar vi jubileumsutställningen med foton, brev och ritningar från skärgårdens arkiv.",
+        "Jag har varit förvaltare här i många år. Nu får jag äntligen berätta vad de här öarna har varit med om."
+      ],
+      "note": "Kom ihåg att hissa flaggan!"
+    },
+    {
+      "title": "Innan husen fanns",
+      "caption": "Engelska huset i dag",
+      "text": [
+        "Det här huset känner du kanske igen. Men tänk dig samma strand utan hus, utan brygga, utan en enda väg.",
+        "Redan år 1800 ritade någon av hela övärlden för hand. Den ritningen är det äldsta vi har."
+      ],
+      "stamp": "Arkiverad"
+    },
+    {
+      "title": "En flytt för mycket",
+      "caption": "Skärgårdsbyn, dagen för flytten",
+      "text": [
+        "Förra veckan tömde vi utställningssalen. Chauffören fick låna ett tomt hus för sista lasset. Jag prickade av lådorna vid bryggan.",
+        "Adressen skulle stå på flyttkvittot. Det var särskilt viktigt, för chauffören gick på semester direkt efteråt."
+      ],
+      "note": "Låda 17 – hanteras varsamt!",
+      "tag": "Arkivflytt"
+    },
+    {
+      "title": "Möt AI-BOB",
+      "caption": "Robotbyn, där AI-BOB håller till",
+      "text": [
+        "Som tur var fick jag hjälp av AI-BOB, Havsbots yngre kusin. Han läste hundratals sidor och gjorde ett sökbart register medan jag hämtade kaffe.",
+        "Jag hann inte ens hälla upp."
+      ],
+      "print": "✓ Handlingarna sorterade\n✓ Registret klart\n✓ Kaffet fortfarande varmt"
+    },
+    {
+      "title": "Något saknas",
+      "caption": "Övärlden, 1800 · blek arkivkopia",
+      "text": [
+        "I går skulle jag rama in ritningen från 1800. Kvar på bordet låg bara en blek kopia. Originalet hade följt med flyttlasset!",
+        "Kvittot saknade adress. Jag ringde flyttfirman. Tillfälliga adresser följde inte med till deras nya system. Chauffören är ledig till måndag. AI-BOB svarade direkt."
+      ],
+      "stamp": "Saknas",
+      "illustration": "original.svg",
+      "print": "Enligt min sofistikerade AI-teknik finns originalet i fyren på Fyrön!",
+      "note": "Första stopp: Fyrön."
+    },
+    {
+      "title": "Jag behöver din hjälp",
+      "caption": "På väg in i viken vid boj 6",
+      "text": [
+        "Jag hittade inget i fyren. Kan du ta reda på varifrån AI-BOB fick adressen?",
+        "Det är redan onsdag och på lördag öppnar utställningen. Vi måste hitta ritningen innan dess! Kör in i viken och lyssna efter AI-BOB. När han anropar dig kan du svara med R eller trycka på hans bild."
+      ],
+      "note": "/ Förvaltaren"
+    }
+  ]
+}

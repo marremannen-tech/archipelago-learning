@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Fasadskiss, fönster med vita luckor">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#acc8cf" stroke-width=".8"/></pattern>
+    <pattern id="slats" width="32" height="8" patternUnits="userSpaceOnUse"><rect width="32" height="8" fill="white"/><path d="M0 6H32" stroke="#aabccc"/></pattern>
+  </defs>
+  <rect width="520" height="300" fill="#e4edf0"/><rect width="520" height="300" fill="url(#grid)"/>
+  <g stroke="#26475a" stroke-width="2" fill="none">
+    <rect x="10" y="10" width="500" height="280"/><path d="M28 62H490M28 250H490M356 250V290"/>
+    <rect x="174" y="75" width="120" height="154" fill="#bed6df"/><path d="M234 75V229M174 126H294M174 178H294M163 73H305M162 231H307"/>
+    <g fill="url(#slats)"><rect x="106" y="76" width="57" height="152"/><rect x="305" y="76" width="57" height="152"/></g>
+    <path d="M106 91H162M106 212H162M305 91H362M305 212H362M338 158L400 123H484M68 76V228M60 76H86M60 228H86"/>
+  </g>
+  <g fill="#26475a" font-family="monospace"><text x="32" y="45" font-size="20">FASAD / FÖNSTERDETALJ</text><text x="402" y="113" font-size="16">VIT KULÖR</text><text x="32" y="276" font-size="15">LEVERANSUNDERLAG</text><text x="380" y="277" font-size="19">KOLLI 17</text></g>
+</svg>

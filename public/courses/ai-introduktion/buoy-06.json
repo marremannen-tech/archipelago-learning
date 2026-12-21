@@ -1,0 +1,73 @@
+{
+  "id": "buoy-06",
+  "order": 6,
+  "title": "Bygg vidare på svaret",
+  "intro": "Du behöver inte få ett perfekt svar direkt. Du kan be AI att förtydliga, korta ned, utveckla eller ändra ett svar. Ge konkret återkoppling på det du vill förbättra.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b06-q01",
+      "type": "comparison",
+      "prompt": "AI har skrivit en för lång text. Vilken följdinstruktion är tydligast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gör texten bättre."
+        },
+        {
+          "id": "b",
+          "text": "Korta ned texten till högst 100 ord, behåll viktig information och använd ett enklare språk."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "feedbackCorrect": "En konkret följdinstruktion berättar både vad som ska ändras och vad som ska behållas.",
+      "feedbackIncorrect": "Försök igen. En konkret följdinstruktion berättar både vad som ska ändras och vad som ska behållas."
+    },
+    {
+      "id": "b06-q02",
+      "type": "true_false",
+      "prompt": "Du kan be AI att ändra ton eller struktur i ett tidigare svar utan att börja om från början i samma chatt.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "true"
+      ],
+      "feedbackCorrect": "En AI-chatt kan normalt använda tillgänglig konversationshistorik när du ger följdinstruktioner.",
+      "feedbackIncorrect": "Försök igen. En AI-chatt kan normalt använda tillgänglig konversationshistorik när du ger följdinstruktioner."
+    },
+    {
+      "id": "b06-q03",
+      "type": "single_select",
+      "prompt": "AI har missförstått målgruppen. Vad är ett bra nästa steg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Förklara vem texten är avsedd för och be AI anpassa svaret."
+        },
+        {
+          "id": "b",
+          "text": "Upprepa exakt samma instruktion utan förtydligande."
+        },
+        {
+          "id": "c",
+          "text": "Använd svaret utan ändringar."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "feedbackCorrect": "Förtydliga det som saknas eller blivit fel så att AI kan anpassa resultatet.",
+      "feedbackIncorrect": "Försök igen. Förtydliga det som saknas eller blivit fel så att AI kan anpassa resultatet."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+#adventure .laundry-fields { display: grid; gap: 6px; border: 0; margin: 0; padding: 0 }
+#adventure .laundry-fields legend { font-weight: 700; padding: 0 0 10px }
+#adventure .laundry-fields label { display: flex; align-items: center; gap: 12px; padding: 8px 12px; min-height: 44px; background: #123e52; border: 1px solid #ffffff42; border-radius: 9px; cursor: pointer }
+#adventure .laundry-fields label:has(:checked) { border-color: #7af6d8; background: #14575b }
+#adventure .laundry-fields input { accent-color: #7af6d8; width: 20px; height: 20px; flex-shrink: 0 }
+#adventure .register-sheet { font: 600 17px/1.6 'Courier New',monospace; border-left: 12px double #96533d; background: repeating-linear-gradient(#fff6df 0 26px,#e1dbc6 26px 27px) }
+#adventure .register-sheet p { font-size: 20px; padding: 18px 0 }
+#adventure .coffee-note { background: #fff1b4; margin: 12px auto; font: italic 20px/1.45 "Segoe Print","Bradley Hand",Georgia,serif }
+#adventure .coffee-note::before { content: '☕'; float: right; font-size: 30px }
+#chart .island-choice button { flex-basis: 42% }

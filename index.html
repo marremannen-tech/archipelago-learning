@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archipelago Learning</title>
+</head>
+<body>
+  <main id="game" aria-label="Skärgårdsspel"></main>
+  <header>
+    <div class="brand">
+      <img src="./textures/waves.svg" alt="">
+      <div>Archipelago Learning</div>
+    </div>
+    <button id="logbook" aria-keyshortcuts="L" title="Öppna loggboken (L)"></button>
+    <button id="stats" aria-label="Prestanda" title="Prestanda (P)" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>
+    </button>
+    <button id="pause" aria-label="Pausa" title="Pausa (Esc)">
+      <svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="4"/></svg>
+    </button>
+  </header>
+  <div id="compass" aria-label="Kompass">
+    <canvas id="tape" width="480" height="52"></canvas>
+    <b id="bearing"></b>
+  </div>
+  <button id="guide" class="quest" aria-pressed="true" aria-keyshortcuts="G">
+    <span id="direction" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 21 21 12 17 3 21Z"/></svg></span>
+    <span id="instruction"></span>
+  </button>
+  <aside hidden></aside>
+  <button id="dock" hidden aria-keyshortcuts="E"></button>
+  <div id="walk-pad" role="group" aria-label="Styrning på land">
+    <button id="stick" aria-label="Dra för att gå"><i></i></button>
+    <button id="run" aria-label="Håll för att springa">Spring</button>
+  </div>
+  <dialog id="island-info" aria-labelledby="info-title">
+    <small></small><h1 id="info-title"></h1><p></p>
+    <form method="dialog"><button>Stäng</button></form>
+  </dialog>
+  <div id="walk-help" class="controls">
+    <b id="island-name"></b>
+    <span><kbd>WASD</kbd> <span id="walk-move">Gå</span></span><span><kbd>Shift</kbd> Spring</span>
+    <span id="look-help">Klicka för musvy, dra eller använd piltangenterna</span>
+  </div>
+  <footer>
+    <div class="dial">
+      <svg viewBox="0 0 160 160" aria-hidden="true">
+        <circle cx="80" cy="80" r="67" pathLength="300" stroke="#ffffff40" stroke-dasharray="220 80"/>
+        <circle id="arc" cx="80" cy="80" r="67" pathLength="300" stroke="#52f2d5" stroke-dasharray="0 300"/>
+        <circle cx="80" cy="80" r="57" pathLength="300" stroke="#d3edf4" stroke-dasharray="1 9" stroke-linecap="butt"/>
+      </svg>
+      <strong id="speed">0,0</strong><small>KNOP</small>
+    </div>
+    <div class="controls">
+      <span><kbd>W</kbd> Gas</span><span><kbd>Shift</kbd> Extra fart</span><span><kbd>S</kbd> Back</span>
+      <span><kbd>A</kbd><kbd>D</kbd> Styr</span><span><kbd>Mellanslag</kbd> Broms</span>
+    </div>
+    <button id="open-map" title="Öppna sjökortet (M)" aria-label="Öppna sjökortet" aria-keyshortcuts="M">
+      <canvas id="mini" width="440" height="440"></canvas>
+      <span class="north">N</span><span class="map-key">M</span>
+    </button>
+  </footer>
+  <div id="helm" role="group" aria-label="Båtstyrning">
+    <div>
+      <button data-drive="KeyA" aria-label="Styr vänster"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button data-drive="KeyD" aria-label="Styr höger"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div>
+      <button data-drive="KeyW">Gas</button>
+      <button data-drive="ShiftLeft" aria-label="Extra fart">Turbo</button>
+      <button data-drive="KeyS">Back</button>
+      <button data-drive="Space">Broms</button>
+    </div>
+  </div>
+  <dialog id="chart" aria-labelledby="chart-title">
+    <div class="chart-top">
+      <h1 id="chart-title">Sjökort</h1>
+      <button id="close-map" aria-label="Stäng sjökortet">×</button>
+    </div>
+    <p>Gå i land vid ankare.</p>
+    <div id="markers"><canvas id="overview" width="880" height="880"></canvas><span class="north">N</span></div>
+    <div class="island-choice"></div>
+    <button id="stop-guide"></button>
+  </dialog>
+  <button id="interact" hidden><kbd>E</kbd><span></span></button>
+  <dialog id="adventure-error">
+    <h1>Äventyret kunde inte läsas</h1>
+    <p>Kontrollera anslutningen och försök igen.</p>
+    <a href="./">Försök igen</a>
+  </dialog>
+  <dialog id="pause-menu">
+    <h1>Pausat</h1>
+    <p class="keyboard-help">E öppnar en boj, lägger till vid ett ankare i högst 3 knop eller tar dig ombord. Använd E vid föremål. Gå med WASD och titta med musen eller piltangenterna.</p>
+    <p class="keyboard-help">M öppnar sjökortet. Välj en boj eller ett ankare för att se mer. G avslutar en tillfällig rutt eller växlar vägledning.</p>
+    <p class="touch-help">Håll in Gas eller Turbo och styr med pilarna. Tryck på bojens namn för att öppna den, på kartan för sjökortet eller på vägledningen för att växla läge. På land: dra styrspaken för att gå, håll Spring för att springa och dra i vyn för att titta. Tryck på knappen som visas vid ett föremål.</p>
+    <p>L öppnar loggboken och R öppnar radion. Vid boj 1–5 finns frivilliga AI-frågor och vid boj 6–10 utflykter. Berättelsen, husuppgifterna och signalkoden är påhittade.</p>
+    <label class="graphics">Grafikkvalitet
+      <select id="quality"><option value="auto">Automatisk</option></select>
+    </label>
+    <div class="sound-settings">
+      <label><input id="sound-enabled" type="checkbox" checked> Ljud</label>
+      <label>Volym <input id="volume" type="range" min="0" max="100" value="35"></label>
+      <div id="sound-status" role="status"></div>
+    </div>
+    <button id="resume">Fortsätt</button>
+    <p id="ai-score"></p>
+    <button id="award" hidden>Visa AI-medaljen</button>
+    <button id="reset-course">Återställ bara AI-frågorna</button>
+    <div id="confirm-reset" hidden>
+      <p>Radera alla sparade svar, poäng och eventuell medalj för AI-utbildningen i den här webbläsaren?</p>
+      <button id="cancel-reset">Avbryt</button>
+      <button id="erase">Ja, radera framstegen</button>
+    </div>
+  </dialog>
+  <dialog id="lesson" aria-labelledby="lesson-title">
+    <button id="leave" aria-label="Stäng och återgå till båten" title="Stäng (Esc)">×</button>
+    <small></small>
+    <h1 id="lesson-title" tabindex="-1"></h1>
+    <div id="content"></div>
+    <p class="storage" role="status" hidden></p>
+  </dialog>
+  <div id="storage-notice" class="storage" role="status" hidden></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

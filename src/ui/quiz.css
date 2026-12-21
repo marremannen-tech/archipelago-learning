@@ -1,0 +1,44 @@
+#interact { max-width: min(94vw,440px); text-align: left; white-space: normal; z-index: 1 }
+#lesson { width: min(540px,94vw); max-width: 94vw; max-height: 92dvh; padding: clamp(18px,3vw,30px); background: #06283bfa; user-select: text; line-height: 1.45 }
+#lesson::backdrop { background: #02182785 }
+#lesson small { padding-right: 35px; letter-spacing: 2px }
+#lesson h1 { margin-right: 29px; line-height: 1.2; text-wrap: balance }
+#lesson :is(h1,legend):focus { outline: none }
+#lesson #leave { position: absolute; right: 14px; top: 14px; width: 34px; height: 34px; background: #ffffff10; color: white; font: 24px/1 'Segoe UI', sans-serif; border-radius: 50% }
+#lesson #leave:hover { background: #ffffff30 }
+#lesson .intro { font-size: 15px; color: #daedf1; margin: 12px 0 }
+.step { display: flex; align-items: center; gap: 15px; margin: 18px 0 11px; font-size: 13px; font-weight: 600; color: #89ebdc }
+.step progress { flex: 1; height: 6px; border: 0; border-radius: 8px; overflow: hidden; background: #284c5b; accent-color: #63ebd5 }
+.step progress::-webkit-progress-bar { background: #284c5b }
+.step progress::-webkit-progress-value { background: #63ebd5 }
+#lesson fieldset { border: 0; padding: 0; margin: 0 0 16px; min-inline-size: 0 }
+#lesson legend { padding: 0; font-size: 17px; font-weight: 650; line-height: 1.32 }
+.hint { color: #bdced6; font-size: 14px; margin: 6px 0 12px }
+#lesson label { display: flex; align-items: center; gap: 12px; font-size: 15px; padding: 11px 14px; margin-top: 8px; background: #ffffff0a; border: 1px solid #ffffff3d; border-radius: 12px; cursor: pointer }
+#lesson label:hover { background: #ffffff14 }
+#lesson input { width: 19px; height: 19px; flex: none; accent-color: #63ebd5; margin: 0; cursor: inherit }
+#lesson label:has(:checked) { background: #63ebd522; border-color: #63ebd5 }
+#lesson label:has(:focus-visible), dialog button:focus-visible { outline: 3px solid #ffdb71; outline-offset: 3px }
+#lesson fieldset:disabled label { cursor: default }
+#lesson button:disabled { background: #294858; color: #b6cad4; cursor: default; border-color: transparent }
+.feedback:not(:empty), .storage { border-radius: 12px; padding: 12px 14px; margin: 12px 0; font-size: 15px }
+.feedback.correct { background: #134a49 }
+.feedback.retry, .storage { color: #ffe2a6; background: #4a391e }
+#storage-notice { position: fixed; top: 19%; left: 50%; transform: translateX(-50%); width: min(440px,92vw); pointer-events: none }
+#lesson .reward { font-size: 17px; font-weight: 700; margin: 10px 0 0; color: #ffdb71 }
+#lesson:has(.medal) { text-align: center }
+.medal { position: relative; isolation: isolate; display: grid; place-items: center; width: 100px; height: 100px; border-radius: 50%; margin: 24px auto 42px; color: #7e4813; font-size: 52px; background: linear-gradient(140deg,#fff1ad,#f7bd4c 70%); border: 5px solid #ffdc79; box-shadow: inset 0 0 0 2px #bc802d, 0 5px 0 #ad6b21 }
+.medal::before, .medal::after { content: ''; position: absolute; top: 94%; width: 29px; height: 32px; background: #43d4bd; clip-path: polygon(0 0,100% 0,100% 100%,50% 70%,0 100%) }
+.medal::before { left: 11px; transform: rotate(20deg) }
+.medal::after { right: 11px; transform: rotate(-20deg) }
+#reset-course, #erase { background: transparent; color: #ffcebd; margin-top: 10px }
+#reset-course:hover, #erase:hover { background: #ffffff16 }
+@media (max-width: 560px) {
+    #guide { top: 119px }
+    #lesson label { padding: 9px 10px }
+}
+@media (max-width: 365px) {
+    #tape { width: 75px }
+    .brand { font-size: 15px }
+    .brand img { width: 42px }
+}

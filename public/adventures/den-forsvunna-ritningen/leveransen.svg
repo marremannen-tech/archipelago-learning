@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 282">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#68a5b9"/><stop offset="1" stop-color="#ffefc1"/></linearGradient>
+    <pattern id="tiles" width="22" height="15" patternUnits="userSpaceOnUse" patternTransform="skewX(-32)">
+      <rect width="22" height="15" fill="#ac402b"/><path d="M0 0V14H22" fill="none" stroke="#7f3128" stroke-width="3"/><path d="M5 0V12" stroke="#dc6743" stroke-width="5"/>
+    </pattern>
+    <path id="pine" d="M0 0l-30 74 12-5-26 61 16-6-30 69H58l-30-69 16 6-26-61 12 5Z"/>
+  </defs>
+  <rect width="500" height="282" fill="url(#sky)"/>
+  <circle cx="401" cy="68" r="40" fill="#fff3c7"/>
+  <path d="M0 172Q98 106 188 161T500 137V282H0" fill="#78938b"/>
+  <g fill="#365b53"><use href="#pine" x="54" y="40"/><use href="#pine" x="101" y="86"/><use href="#pine" x="489" y="91"/></g>
+  <path d="M96 106H395L501 240V282H14V233Z" fill="#873d2d"/>
+  <path d="M91 101H397L307 241H-3Z" fill="url(#tiles)"/>
+  <path d="M-4 242H307L397 101 507 248" fill="none" stroke="#f7e9c7" stroke-width="13"/>
+  <path d="M175 62H219V131L199 144H175Z" fill="#734338"/><path d="M199 62H219V131L199 144Z" fill="#4e3834"/>
+  <rect x="169" y="54" width="56" height="12" fill="#393d41"/>
+  <path d="M260 46q10-5 20 6 6-13 17-12m9 34q8-5 15 4 4-10 14-9" fill="none" stroke="#384d55" stroke-width="3"/>
+  <use href="#pine" x="-11" y="102" fill="#24483e"/>
+</svg>

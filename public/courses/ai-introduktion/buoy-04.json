@@ -1,0 +1,77 @@
+{
+  "id": "buoy-04",
+  "order": 4,
+  "title": "Lär känna Intric",
+  "intro": "Intric är en plattform där AI-modeller, chattar, assistenter, kunskapskällor och verktyg kan samlas. Tänk på Intric som en verkstad: du beskriver vad du vill göra och använder de verktyg som finns tillgängliga för uppgiften.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b04-q01",
+      "type": "single_select",
+      "prompt": "Vad är Intric?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En enskild AI-modell."
+        },
+        {
+          "id": "b",
+          "text": "En plattform för AI-användning och AI-baserade lösningar."
+        },
+        {
+          "id": "c",
+          "text": "Enbart ett verktyg för att lagra dokument."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "feedbackCorrect": "Intric är en plattform som kan samla olika AI-modeller, funktioner och kunskapskällor.",
+      "feedbackIncorrect": "Försök igen. Intric är en plattform som kan samla olika AI-modeller, funktioner och kunskapskällor."
+    },
+    {
+      "id": "b04-q02",
+      "type": "true_false",
+      "prompt": "En AI-plattform kan erbjuda flera olika AI-modeller i samma miljö.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "true"
+      ],
+      "feedbackCorrect": "Olika modeller kan erbjudas inom samma plattform, beroende på konfiguration och behörighet.",
+      "feedbackIncorrect": "Försök igen. Olika modeller kan erbjudas inom samma plattform, beroende på konfiguration och behörighet."
+    },
+    {
+      "id": "b04-q03",
+      "type": "single_select",
+      "prompt": "Vad behöver du tänka på när du använder Intric i arbetet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Att plattformen automatiskt godkänner alla uppgifter som du skriver in."
+        },
+        {
+          "id": "b",
+          "text": "Att du inte behöver kontrollera svar när du använder en arbetsplattform."
+        },
+        {
+          "id": "c",
+          "text": "Att följa organisationens riktlinjer och använda funktioner som du har rätt att använda."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "feedbackCorrect": "En godkänd plattform ersätter inte reglerna för informationshantering eller din egen kontroll av svaren.",
+      "feedbackIncorrect": "Försök igen. En godkänd plattform ersätter inte reglerna för informationshantering eller din egen kontroll av svaren."
+    }
+  ]
+}

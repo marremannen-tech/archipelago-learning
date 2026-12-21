@@ -1,0 +1,83 @@
+{
+  "id": "buoy-02",
+  "order": 2,
+  "title": "Generativ AI",
+  "intro": "Generativ AI kan skapa nytt innehåll utifrån dina instruktioner, exempelvis text, bilder och sammanfattningar. Resultatet är ett förslag som behöver granskas.",
+  "points": 100,
+  "questions": [
+    {
+      "id": "b02-q01",
+      "type": "single_select",
+      "prompt": "Vad kan generativ AI hjälpa dig att skapa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bara färdiga mallar som redan finns sparade."
+        },
+        {
+          "id": "b",
+          "text": "Bara matematiska beräkningar."
+        },
+        {
+          "id": "c",
+          "text": "Nya textutkast, bilder och sammanfattningar."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "feedbackCorrect": "Generativ AI kan skapa olika slags innehåll beroende på vilken modell och tjänst du använder.",
+      "feedbackIncorrect": "Försök igen. Generativ AI kan skapa olika slags innehåll beroende på vilken modell och tjänst du använder."
+    },
+    {
+      "id": "b02-q02",
+      "type": "true_false",
+      "prompt": "Generativ AI hämtar alltid sina svar från en kontrollerad faktadatabas.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Sant"
+        },
+        {
+          "id": "false",
+          "text": "Falskt"
+        }
+      ],
+      "correctOptionIds": [
+        "false"
+      ],
+      "feedbackCorrect": "Generativ AI skapar svar utifrån bland annat inlärda mönster och tillgänglig kontext. Uppgifter kan därför vara felaktiga.",
+      "feedbackIncorrect": "Försök igen. Generativ AI skapar svar utifrån bland annat inlärda mönster och tillgänglig kontext. Uppgifter kan därför vara felaktiga."
+    },
+    {
+      "id": "b02-q03",
+      "type": "multi_select",
+      "prompt": "Vilka uppgifter kan en textbaserad generativ AI hjälpa till med? Välj alla som passar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skriva ett första mejlutkast."
+        },
+        {
+          "id": "b",
+          "text": "Ge förslag på rubriker."
+        },
+        {
+          "id": "c",
+          "text": "Garantera att samtliga uppgifter i ett svar är korrekta."
+        },
+        {
+          "id": "d",
+          "text": "Sammanfatta en text som du får dela."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "feedbackCorrect": "AI kan skapa och bearbeta text, men kan inte garantera att allt innehåll stämmer.",
+      "feedbackIncorrect": "Försök igen. AI kan skapa och bearbeta text, men kan inte garantera att allt innehåll stämmer."
+    }
+  ]
+}

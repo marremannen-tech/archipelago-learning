@@ -1,0 +1,44 @@
+#adventure.radio-panel {
+    --gutter: clamp(14px, 3vw, 22px);
+    width: min(430px, 94vw);
+    margin: auto auto auto clamp(3vw, 24px, 5vw);
+    padding: 0 var(--gutter) var(--gutter);
+    background: #06283bf7;
+    border-color: #70e8df70;
+    overflow-wrap: anywhere;
+    overscroll-behavior: contain;
+    scroll-padding-top: min(140px, 28dvh);
+}
+#adventure.radio-panel::backdrop { background: #02182740 }
+#adventure.radio-panel .radio-bar {
+    position: sticky; top: 0; z-index: 1;
+    display: flex; align-items: center; gap: 14px;
+    margin: 0 calc(-1 * var(--gutter)) 16px;
+    padding: 14px var(--gutter);
+    background: linear-gradient(115deg, #145468, #092d43);
+    border-bottom: 1px solid #70e8df50;
+}
+#adventure.radio-panel .radio-bar img { width: clamp(68px, 14dvh, 104px); border-radius: 50%; box-shadow: 0 0 0 2px #69efd6 }
+#adventure.radio-panel .radio-bar small { margin: 0; letter-spacing: 1.5px }
+#adventure.radio-panel .radio-bar b { font-size: 24px }
+#adventure.radio-panel .leave { position: static; flex: none; margin-left: auto; border-radius: 50% }
+#adventure.radio-panel .radio-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0 }
+#adventure.radio-panel .paper { margin-top: 14px; border-radius: 14px; background: #ddf7f2; color: #073249 }
+#adventure.radio-panel details { border-top: 1px solid #ffffff35 }
+#adventure.radio-panel details[open] { padding-bottom: 12px }
+#adventure.radio-panel summary { padding: 12px 0; cursor: pointer; color: #b9e9ef }
+#adventure.radio-panel summary:hover, #adventure.radio-panel details[open] summary { color: white }
+#adventure.radio-panel :is(summary,h2) b { margin-left: 8px; padding: 3px 6px; background: #ffdb71; color: #06283b; border-radius: 6px; font-size: 12px }
+#adventure.radio-panel details p { margin: 0 }
+@media(max-width: 500px), (max-height: 500px) {
+    #adventure.radio-panel .radio-bar { padding-block: 8px; gap: 10px; margin-bottom: 10px }
+    #adventure.radio-panel .radio-bar img { width: 60px }
+    #adventure.radio-panel .radio-bar b { font-size: 19px }
+}
+@media(max-width: 500px) { #adventure.radio-panel { margin-inline: auto } }
+#adventure.radio-panel .radio-bar .journal-back { flex:none; padding:0; margin:0; justify-content:center; width:44px }
+@media(max-width:380px), (max-height:360px) {
+    #adventure.radio-panel .radio-bar { gap:5px; padding:6px }
+    #adventure.radio-panel .radio-bar img { width:46px }
+    #adventure.radio-panel .radio-bar small { font-size:10px; letter-spacing:.5px }
+}

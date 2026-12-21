@@ -1,0 +1,11 @@
+#adventure .sort-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px }
+#adventure .sort-grid button { justify-items: center; text-align: center; padding: 8px 4px; font-size: 14px; overflow-wrap: anywhere; hyphens: auto }
+#adventure .sort-grid button[aria-pressed=true] { border: 2px solid #ffdb71; background: #205970 }
+#adventure .sort-grid button:disabled { opacity: .52; cursor: default }
+#adventure .sort-guide { font-size: 14px }
+#adventure .check-guide { font-weight: bold; background: #ffe08a; border-left: 4px solid #9c471a; padding-left: 6px }
+#chart .island-choice { display: flex; gap: 6px; margin: 8px 0; flex-wrap: wrap }
+#chart .island-choice button { flex: 1; font-size: 14px; height: auto; min-height: 44px; padding: 6px }
+#chart .island-choice button[aria-pressed=true] { color: white; outline: 2px solid #ffdb71 }
+#chart .island-choice:empty { display: none }
+#adventure .gold-note::before { content: '✦'; font-size: 36px; color: #986009; margin-right: 12px; float: left }

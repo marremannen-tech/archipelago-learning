@@ -1,0 +1,12 @@
+body.opening > :not(#game,.album,#skip-flight,script), body:has(#adventure-error[open]) > :not(#adventure-error) { display: none !important }
+body.opening { background: #03151c }
+body.opening #game { animation: sea-reveal 1.35s ease-out both }
+body.opening #game canvas { transform-origin: top left; pointer-events: none }
+body.opening.launch #game { position: fixed; inset: 0; z-index: 11; animation: none; pointer-events: none }
+body.opening.launch .album { pointer-events: none }
+body.arrived > :is(header,footer,#guide,#compass,#helm,#dock) { animation: sea-reveal .8s ease-out }
+#skip-flight { position: fixed; z-index: 12; right: 4vw; bottom: max(16px,env(safe-area-inset-bottom)); width: auto; border-radius: 24px; font: 600 14px 'Segoe UI',sans-serif; padding: 0 18px }
+@keyframes sea-reveal { from { opacity: 0 } to { opacity: 1 } }
+@media (prefers-reduced-motion: reduce) {
+  body.opening #game, body.arrived > :is(header,footer,#guide,#compass,#helm,#dock) { animation: none }
+}
