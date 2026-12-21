@@ -1,8 +1,16 @@
 # Archipelago Learning
 
-![A sun over two waves](public/textures/waves.svg)
+**[▶ Play in your browser](https://marremannen-tech.github.io/archipelago-learning/)** · Swedish · Desktop and mobile · No sign-in
+
+[![Motorboat approaching the islands in Archipelago Learning](docs/screenshots/sailing.jpg)](https://marremannen-tech.github.io/archipelago-learning/)
 
 Explore a Swedish archipelago by motorboat and on foot. In **Den försvunna ritningen** (The Missing Drawing), a digital assistant has misplaced a historic drawing. Compare clues from five islands, check the assistant’s claims and solve the mystery. Ten learning buoys introduce practical AI literacy. The game and lessons are in Swedish.
+
+## Screenshots
+
+| Start your journey | Explore the village | Follow the clues |
+| :---: | :---: | :---: |
+| [![Opening view over the archipelago](docs/screenshots/title.jpg)](docs/screenshots/title.jpg) | [![The village in the story album](docs/screenshots/village.jpg)](docs/screenshots/village.jpg) | [![The captain’s logbook](docs/screenshots/journal.jpg)](docs/screenshots/journal.jpg) |
 
 ## Run locally
 
@@ -22,6 +30,8 @@ npm test
 npm run build
 npm run preview
 ```
+
+The [Pages workflow](.github/workflows/pages.yml) tests and builds each push to main, then publishes only the static build. For a fork, choose **Settings → Pages → Source → GitHub Actions** and update the play links above.
 
 Serve the **contents** of `dist` together over HTTP(S), not by double-clicking the HTML. Relative URLs support hosting under a subdirectory. Keep the bundled license notices. The preview server is for local checks only. All files in the public directory are deployed as-is; never put credentials or personal records there.
 
