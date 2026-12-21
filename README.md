@@ -4,7 +4,7 @@
 
 [![Motorboat approaching the islands in Archipelago Learning](docs/screenshots/sailing.jpg)](https://marremannen-tech.github.io/archipelago-learning/)
 
-Explore a Swedish archipelago by motorboat and on foot. In **Den försvunna ritningen** (The Missing Drawing), a digital assistant has misplaced a historic drawing. Compare clues from five islands, check the assistant’s claims and solve the mystery. Ten learning buoys introduce practical AI literacy. The game and lessons are in Swedish.
+Explore a Swedish archipelago by motorboat and on foot. In **Den försvunna ritningen** (The Missing Drawing), a digital assistant has misplaced a historic drawing. Compare clues from five islands, check the assistant’s claims and solve the mystery. Learning buoys introduce practical AI literacy. The game and lessons are in Swedish.
 
 ## Screenshots
 
