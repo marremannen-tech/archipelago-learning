@@ -47,3 +47,5 @@ Contributions are welcome. Include the steps to reproduce a problem and run the 
 ## License and credits
 
 [MIT](LICENSE) covers the project code and original game content. Models and sound are generated locally. The illustrations are SVG; the procedural coastal texture packs wood, tiles and stone into RGB channels. Three.js is distributed under [its own MIT license](public/THREE-LICENSE.txt). Development dependencies retain their respective licenses.
+
+Portions of the code are adapted from [Storm Passage](https://github.com/heldeneye/storm-passage), Copyright (c) 2026 Heldeneye, under the MIT License. The [original license and copyright notice](public/STORM-PASSAGE-LICENSE.txt) are included in this repository and in the published game build.
